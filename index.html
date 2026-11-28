@@ -439,6 +439,83 @@
       color: var(--accent-fg);
     }
 
+    .cert-group-title {
+      margin: 1rem 0 0.65rem;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (max-width: 1024px) {
+      .cert-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 560px) {
+      .cert-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .cert-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0;
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .cert-card h4 {
+      margin: 0;
+      font-size: 0.98rem;
+      line-height: 1.3;
+    }
+
+    .cert-card p.meta {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    .cert-card-footer {
+      margin-top: auto;
+      padding-top: 0.55rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.45rem;
+    }
+
+    .cert-card-footer .cert-badge {
+      margin-left: 0;
+    }
+
+    .cert-card-footer a {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cert-card-footer a:hover {
+      border-bottom-color: var(--accent);
+    }
+
     .heatmap-card {
       background-color: #1e2024;
       color: #f3f4f6;
@@ -794,27 +871,102 @@
       </div>
 
       <h3 class="subsection-title">Certificates &amp; Career-Plan Credentials</h3>
+
+      <h4 class="cert-group-title">Completed (8)</h4>
+      <div class="cert-grid">
+        <article class="cert-card">
+          <h4>AI Fluency: Framework &amp; Foundations</h4>
+          <p class="meta">Anthropic Academy</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Nov 2026</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>AI Fluency for Small Businesses</h4>
+          <p class="meta">Anthropic Academy</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Nov 2026</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Introduction to Evals</h4>
+          <p class="meta">Anthropic Academy</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Nov 2026</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Building with the Claude API</h4>
+          <p class="meta">Anthropic Academy · 67 lessons</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Nov 2026</span>
+            <a href="https://academy.claude.com/badges/6c73d3fa-84ec-4a34-b5ce-206a8fc1fbb6" target="_blank" rel="noopener noreferrer">View badge</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>CS50x — Computer Science</h4>
+          <p class="meta">Harvard University (edX)</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Completed</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Introduction to Programming with Python</h4>
+          <p class="meta">Domestika · GUI &amp; Automation</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Completed</span>
+            <a href="https://github.com/HipolitoB/calculadora-croissant" target="_blank" rel="noopener noreferrer">Capstone repo</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Forma't al Port — Port Logistics</h4>
+          <p class="meta">Escola Europea - Intermodal Transport</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">2026</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Japanese Language &amp; Business Culture</h4>
+          <p class="meta">Asociación Japonesa de Salta</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">2022–2025</span>
+          </div>
+        </article>
+      </div>
+
+      <h4 class="cert-group-title">In Progress (4)</h4>
+      <div class="cert-grid">
+        <article class="cert-card">
+          <h4>Port Virtual Lab (PVL)</h4>
+          <p class="meta">Escola Europea · Intermodal Simulation</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">Nov–Dec 2026</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Mediterranean Day with PLIKA</h4>
+          <p class="meta">Escola Europea · MedPorts Seminar</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">30 Nov 2026</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Elements of AI &amp; Building AI</h4>
+          <p class="meta">University of Helsinki</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">Active</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>AI Fundamentals &amp; Data Labs</h4>
+          <p class="meta">IBM SkillsBuild · Granite &amp; Pydantic</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">Active</span>
+          </div>
+        </article>
+      </div>
+
       <div class="grid">
-        <article class="card">
-          <h3>Completed</h3>
-          <ul class="cert-list">
-            <li><strong>Anthropic Academy</strong> — AI Fluency: Framework &amp; Foundations <span class="cert-badge cert-badge--done">Nov 2026</span></li>
-            <li><strong>Anthropic Academy</strong> — AI Fluency for Small Businesses <span class="cert-badge cert-badge--done">Nov 2026</span></li>
-            <li><strong>Anthropic Academy</strong> — Introduction to Evals <span class="cert-badge cert-badge--done">Nov 2026</span></li>
-            <li><strong>Harvard CS50x</strong> — Computer Science <span class="cert-badge cert-badge--done">Completed</span></li>
-            <li><strong>Python Programming (Domestika)</strong> — Automation <span class="cert-badge cert-badge--done">Completed</span></li>
-          </ul>
-        </article>
-        <article class="card">
-          <h3>In Progress</h3>
-          <ul class="cert-list">
-            <li><strong>Port Virtual Lab (PVL) — Escola Europea</strong> — Intermodal Logistics Simulation <span class="cert-badge">Nov–Dec 2026</span></li>
-            <li><strong>Mediterranean Day with PLIKA — Escola Europea</strong> — MedPorts &amp; Intermodal Certificate <span class="cert-badge">Nov 2026</span></li>
-            <li><strong>Anthropic Academy</strong> — Building with the Claude API <span class="cert-badge">Active · 67 lessons</span></li>
-            <li><strong>Elements of AI (Univ. of Helsinki)</strong> — Intro to AI &amp; Building AI <span class="cert-badge">Active</span></li>
-            <li><strong>IBM SkillsBuild</strong> — AI Fundamentals, Generative AI &amp; IBM Granite/Pydantic Labs <span class="cert-badge">Active</span></li>
-          </ul>
-        </article>
         <article class="card">
           <h3>Planned — Trade, Finance &amp; Data (2027–2030)</h3>
           <ul class="cert-list">
