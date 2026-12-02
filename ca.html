@@ -451,11 +451,33 @@
     }
 
     .heatmap-card {
+      position: relative;
       background-color: #1e2024;
       color: #f3f4f6;
       border: 1px solid #32363e;
       padding: 1.25rem 1.4rem;
       margin-bottom: 1rem;
+    }
+
+    .hm-tooltip {
+      position: absolute;
+      z-index: 20;
+      pointer-events: none;
+      opacity: 0;
+      transform: translate(-50%, -100%);
+      background-color: #0b1220;
+      color: #f8fafc;
+      border: 1px solid #60a5fa;
+      padding: 0.3rem 0.55rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+      transition: opacity 0.1s ease;
+    }
+
+    .hm-tooltip[data-visible="true"] {
+      opacity: 1;
     }
 
     .heatmap-scroll {
@@ -495,10 +517,20 @@
     .hm-q4 { background-color: #3b82f6; }
     .hm-q5 { background-color: #1d4ed8; }
 
+    .hm-c[data-date] {
+      cursor: pointer;
+    }
+
+    .hm-c[data-date]:hover,
+    .hm-c[data-date]:focus-visible {
+      outline: 1.5px solid #f8fafc;
+      outline-offset: 1px;
+    }
+
     .hm-today {
-      outline: 1.5px solid #0b0d10;
-      outline-offset: -2px;
-      box-shadow: 0 0 0 1px #93c5fd;
+      outline: 1.5px solid #f8fafc;
+      outline-offset: -1px;
+      box-shadow: 0 0 0 1px #60a5fa;
     }
 
     .heatmap-year {
@@ -1122,384 +1154,385 @@
     <section id="languages">
       <h2>Ratxa d'Anki i Perfil Lingüístic Unificat</h2>
       <div class="heatmap-card" aria-label="Mapa de calor de repassos d'Anki 2026 i ratxa contínua">
+        <div class="hm-tooltip" role="tooltip" aria-hidden="true"></div>
         <div class="heatmap-scroll">
           <div class="heatmap-grid">
             <span class="hm-c hm-empty"></span>
             <span class="hm-c hm-empty"></span>
             <span class="hm-c hm-empty"></span>
-            <span class="hm-c hm-q4" title="2026-01-01: 358 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-01-02: 200 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-01-03: 265 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-01-04: 210 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-01-05: 160 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-01-06: 229 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-01-07: 186 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-01-08: 167 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-01-09: 244 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-01-10: 388 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-01-11: 123 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-01-12: 71 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-01-13: 26 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-01-14: 171 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-01-15: 288 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-01-16: 390 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-01-17: 118 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-01-18: 239 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-01-19: 365 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-01-20: 194 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-01-21: 156 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-01-22: 15 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-01-23: 392 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-01-24: 281 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-01-25: 260 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-01-26: 64 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-01-27: 112 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-01-28: 303 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-01-29: 460 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-01-30: 328 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-01-31: 490 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-02-01: 95 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-02-02: 229 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-02-03: 39 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-02-04: 293 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-02-05: 169 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-02-06: 415 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-02-07: 302 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-02-08: 75 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-02-09: 234 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-02-10: 219 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-02-11: 419 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-02-12: 83 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-02-13: 53 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-02-14: 243 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-02-15: 128 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-02-16: 331 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-02-17: 388 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-02-18: 81 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-02-19: 230 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-02-20: 489 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-02-21: 104 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-02-22: 364 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-02-23: 165 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-02-24: 112 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-02-25: 11 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-02-26: 458 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-02-27: 18 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-02-28: 82 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-03-01: 329 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-03-02: 259 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-03-03: 171 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-03-04: 73 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-03-05: 112 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-03-06: 43 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-03-07: 175 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-03-08: 219 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-03-09: 333 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-03-10: 149 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-03-11: 289 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-03-12: 72 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-03-13: 52 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-03-14: 144 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-03-15: 27 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-03-16: 381 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-03-17: 494 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-03-18: 277 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-03-19: 302 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-03-20: 402 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-03-21: 256 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-03-22: 461 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-03-23: 98 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-03-24: 127 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-03-25: 193 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-03-26: 445 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-03-27: 185 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-03-28: 301 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-03-29: 114 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-03-30: 424 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-03-31: 367 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-04-01: 19 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-04-02: 325 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-04-03: 454 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-04-04: 413 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-04-05: 274 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-04-06: 195 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-04-07: 327 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-04-08: 55 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-04-09: 114 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-04-10: 170 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-04-11: 239 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-04-12: 490 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-04-13: 419 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-04-14: 365 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-04-15: 485 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-04-16: 202 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-04-17: 133 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-04-18: 469 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-04-19: 488 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-04-20: 476 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-04-21: 388 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-04-22: 301 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-04-23: 439 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-04-24: 239 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-04-25: 110 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-04-26: 423 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-04-27: 369 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-04-28: 468 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-04-29: 233 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-04-30: 105 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-05-01: 52 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-05-02: 450 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-05-03: 236 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-05-04: 215 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-05-05: 43 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-05-06: 392 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-05-07: 332 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-05-08: 235 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-05-09: 237 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-05-10: 463 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-05-11: 249 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-05-12: 32 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-05-13: 488 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-05-14: 342 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-05-15: 46 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-05-16: 161 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-05-17: 193 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-05-18: 90 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-05-19: 193 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-05-20: 342 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-05-21: 469 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-05-22: 442 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-05-23: 76 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-05-24: 304 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-05-25: 449 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-05-26: 145 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-05-27: 422 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-05-28: 284 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-05-29: 311 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-05-30: 80 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-05-31: 356 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-06-01: 184 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-06-02: 328 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-06-03: 357 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-06-04: 75 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-06-05: 103 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-06-06: 103 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-06-07: 377 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-06-08: 263 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-06-09: 147 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-06-10: 480 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-06-11: 66 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-06-12: 305 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-06-13: 221 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-06-14: 494 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-06-15: 222 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-06-16: 76 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-06-17: 173 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-06-18: 95 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-06-19: 105 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-06-20: 223 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-06-21: 410 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-06-22: 421 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-06-23: 57 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-06-24: 33 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-06-25: 293 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-06-26: 474 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-06-27: 88 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-06-28: 362 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-06-29: 226 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-06-30: 107 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-07-01: 323 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-07-02: 144 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-07-03: 44 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-07-04: 360 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-07-05: 279 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-07-06: 107 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-07-07: 208 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-07-08: 402 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-07-09: 307 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-07-10: 466 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-07-11: 128 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-07-12: 499 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-07-13: 104 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-07-14: 36 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-07-15: 438 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-07-16: 295 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-07-17: 303 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-07-18: 315 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-07-19: 432 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-07-20: 345 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-07-21: 351 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-07-22: 268 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-07-23: 40 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-07-24: 249 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-07-25: 428 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-07-26: 23 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-07-27: 440 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-07-28: 52 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-07-29: 453 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-07-30: 179 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-07-31: 196 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-08-01: 73 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-08-02: 282 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-08-03: 374 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-08-04: 422 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-08-05: 152 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-08-06: 64 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-08-07: 370 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-08-08: 400 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-08-09: 154 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-08-10: 196 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-08-11: 119 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-08-12: 218 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-08-13: 304 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-08-14: 87 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-08-15: 272 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-08-16: 121 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-08-17: 422 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-08-18: 453 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-08-19: 168 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-08-20: 362 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-08-21: 115 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-08-22: 77 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-08-23: 352 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-08-24: 328 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-08-25: 114 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-08-26: 162 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-08-27: 299 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-08-28: 247 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-08-29: 481 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-08-30: 301 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-08-31: 21 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-09-01: 208 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-09-02: 60 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-09-03: 145 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-09-04: 493 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-09-05: 321 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-09-06: 121 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-09-07: 289 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-09-08: 350 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-09-09: 245 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-09-10: 339 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-09-11: 124 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-09-12: 492 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-09-13: 211 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-09-14: 380 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-09-15: 192 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-09-16: 409 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-09-17: 307 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-09-18: 326 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-09-19: 261 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-09-20: 306 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-09-21: 335 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-09-22: 156 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-09-23: 60 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-09-24: 266 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-09-25: 496 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-09-26: 54 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-09-27: 188 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-09-28: 442 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-09-29: 291 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-09-30: 24 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-10-01: 152 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-10-02: 293 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-10-03: 456 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-10-04: 475 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-10-05: 477 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-10-06: 214 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-10-07: 186 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-10-08: 191 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-10-09: 262 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-10-10: 429 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-10-11: 152 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-10-12: 178 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-10-13: 221 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-10-14: 257 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-10-15: 406 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-10-16: 76 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-10-17: 147 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-10-18: 462 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-10-19: 266 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-10-20: 12 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-10-21: 16 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-10-22: 125 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-10-23: 170 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-10-24: 47 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-10-25: 98 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-10-26: 330 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-10-27: 203 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-10-28: 171 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-10-29: 132 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-10-30: 459 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-10-31: 471 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-11-01: 233 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-11-02: 357 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-11-03: 413 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-11-04: 487 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-11-05: 492 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-11-06: 371 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-11-07: 374 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-11-08: 57 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-11-09: 354 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-11-10: 351 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-11-11: 483 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-11-12: 240 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-11-13: 117 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-11-14: 124 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-11-15: 387 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-11-16: 224 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-11-17: 143 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-11-18: 246 reviews"></span>
-            <span class="hm-c hm-q3" title="2026-11-19: 275 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-11-20: 31 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-11-21: 333 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-11-22: 365 reviews"></span>
-            <span class="hm-c hm-q1" title="2026-11-23: 14 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-11-24: 395 reviews"></span>
-            <span class="hm-c hm-q2" title="2026-11-25: 133 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-11-26: 497 reviews"></span>
-            <span class="hm-c hm-q5" title="2026-11-27: 469 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-11-28: 356 reviews"></span>
-            <span class="hm-c hm-q4" title="2026-11-29: 327 reviews"></span>
-            <span class="hm-c hm-q1 hm-today" title="2026-11-30: 30 reviews"></span>
-            <span class="hm-c hm-future" title="2026-12-01"></span>
-            <span class="hm-c hm-future" title="2026-12-02"></span>
-            <span class="hm-c hm-future" title="2026-12-03"></span>
-            <span class="hm-c hm-future" title="2026-12-04"></span>
-            <span class="hm-c hm-future" title="2026-12-05"></span>
-            <span class="hm-c hm-future" title="2026-12-06"></span>
-            <span class="hm-c hm-future" title="2026-12-07"></span>
-            <span class="hm-c hm-future" title="2026-12-08"></span>
-            <span class="hm-c hm-future" title="2026-12-09"></span>
-            <span class="hm-c hm-future" title="2026-12-10"></span>
-            <span class="hm-c hm-future" title="2026-12-11"></span>
-            <span class="hm-c hm-future" title="2026-12-12"></span>
-            <span class="hm-c hm-future" title="2026-12-13"></span>
-            <span class="hm-c hm-future" title="2026-12-14"></span>
-            <span class="hm-c hm-future" title="2026-12-15"></span>
-            <span class="hm-c hm-future" title="2026-12-16"></span>
-            <span class="hm-c hm-future" title="2026-12-17"></span>
-            <span class="hm-c hm-future" title="2026-12-18"></span>
-            <span class="hm-c hm-future" title="2026-12-19"></span>
-            <span class="hm-c hm-future" title="2026-12-20"></span>
-            <span class="hm-c hm-future" title="2026-12-21"></span>
-            <span class="hm-c hm-future" title="2026-12-22"></span>
-            <span class="hm-c hm-future" title="2026-12-23"></span>
-            <span class="hm-c hm-future" title="2026-12-24"></span>
-            <span class="hm-c hm-future" title="2026-12-25"></span>
-            <span class="hm-c hm-future" title="2026-12-26"></span>
-            <span class="hm-c hm-future" title="2026-12-27"></span>
-            <span class="hm-c hm-future" title="2026-12-28"></span>
-            <span class="hm-c hm-future" title="2026-12-29"></span>
-            <span class="hm-c hm-future" title="2026-12-30"></span>
-            <span class="hm-c hm-future" title="2026-12-31"></span>
+            <span class="hm-c hm-q4" data-date="2026-01-01" data-reviews="358" tabindex="0" aria-label="2026-01-01: 358 repassos" title="2026-01-01: 358 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-02" data-reviews="200" tabindex="0" aria-label="2026-01-02: 200 repassos" title="2026-01-02: 200 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-03" data-reviews="265" tabindex="0" aria-label="2026-01-03: 265 repassos" title="2026-01-03: 265 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-04" data-reviews="210" tabindex="0" aria-label="2026-01-04: 210 repassos" title="2026-01-04: 210 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-05" data-reviews="160" tabindex="0" aria-label="2026-01-05: 160 repassos" title="2026-01-05: 160 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-06" data-reviews="229" tabindex="0" aria-label="2026-01-06: 229 repassos" title="2026-01-06: 229 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-07" data-reviews="186" tabindex="0" aria-label="2026-01-07: 186 repassos" title="2026-01-07: 186 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-08" data-reviews="167" tabindex="0" aria-label="2026-01-08: 167 repassos" title="2026-01-08: 167 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-09" data-reviews="244" tabindex="0" aria-label="2026-01-09: 244 repassos" title="2026-01-09: 244 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-01-10" data-reviews="388" tabindex="0" aria-label="2026-01-10: 388 repassos" title="2026-01-10: 388 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-11" data-reviews="123" tabindex="0" aria-label="2026-01-11: 123 repassos" title="2026-01-11: 123 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-01-12" data-reviews="71" tabindex="0" aria-label="2026-01-12: 71 repassos" title="2026-01-12: 71 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-01-13" data-reviews="26" tabindex="0" aria-label="2026-01-13: 26 repassos" title="2026-01-13: 26 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-14" data-reviews="171" tabindex="0" aria-label="2026-01-14: 171 repassos" title="2026-01-14: 171 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-15" data-reviews="288" tabindex="0" aria-label="2026-01-15: 288 repassos" title="2026-01-15: 288 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-01-16" data-reviews="390" tabindex="0" aria-label="2026-01-16: 390 repassos" title="2026-01-16: 390 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-17" data-reviews="118" tabindex="0" aria-label="2026-01-17: 118 repassos" title="2026-01-17: 118 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-18" data-reviews="239" tabindex="0" aria-label="2026-01-18: 239 repassos" title="2026-01-18: 239 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-01-19" data-reviews="365" tabindex="0" aria-label="2026-01-19: 365 repassos" title="2026-01-19: 365 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-20" data-reviews="194" tabindex="0" aria-label="2026-01-20: 194 repassos" title="2026-01-20: 194 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-21" data-reviews="156" tabindex="0" aria-label="2026-01-21: 156 repassos" title="2026-01-21: 156 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-01-22" data-reviews="15" tabindex="0" aria-label="2026-01-22: 15 repassos" title="2026-01-22: 15 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-01-23" data-reviews="392" tabindex="0" aria-label="2026-01-23: 392 repassos" title="2026-01-23: 392 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-24" data-reviews="281" tabindex="0" aria-label="2026-01-24: 281 repassos" title="2026-01-24: 281 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-25" data-reviews="260" tabindex="0" aria-label="2026-01-25: 260 repassos" title="2026-01-25: 260 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-01-26" data-reviews="64" tabindex="0" aria-label="2026-01-26: 64 repassos" title="2026-01-26: 64 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-27" data-reviews="112" tabindex="0" aria-label="2026-01-27: 112 repassos" title="2026-01-27: 112 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-01-28" data-reviews="303" tabindex="0" aria-label="2026-01-28: 303 repassos" title="2026-01-28: 303 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-01-29" data-reviews="460" tabindex="0" aria-label="2026-01-29: 460 repassos" title="2026-01-29: 460 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-01-30" data-reviews="328" tabindex="0" aria-label="2026-01-30: 328 repassos" title="2026-01-30: 328 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-01-31" data-reviews="490" tabindex="0" aria-label="2026-01-31: 490 repassos" title="2026-01-31: 490 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-01" data-reviews="95" tabindex="0" aria-label="2026-02-01: 95 repassos" title="2026-02-01: 95 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-02-02" data-reviews="229" tabindex="0" aria-label="2026-02-02: 229 repassos" title="2026-02-02: 229 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-03" data-reviews="39" tabindex="0" aria-label="2026-02-03: 39 repassos" title="2026-02-03: 39 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-02-04" data-reviews="293" tabindex="0" aria-label="2026-02-04: 293 repassos" title="2026-02-04: 293 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-02-05" data-reviews="169" tabindex="0" aria-label="2026-02-05: 169 repassos" title="2026-02-05: 169 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-02-06" data-reviews="415" tabindex="0" aria-label="2026-02-06: 415 repassos" title="2026-02-06: 415 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-02-07" data-reviews="302" tabindex="0" aria-label="2026-02-07: 302 repassos" title="2026-02-07: 302 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-08" data-reviews="75" tabindex="0" aria-label="2026-02-08: 75 repassos" title="2026-02-08: 75 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-02-09" data-reviews="234" tabindex="0" aria-label="2026-02-09: 234 repassos" title="2026-02-09: 234 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-02-10" data-reviews="219" tabindex="0" aria-label="2026-02-10: 219 repassos" title="2026-02-10: 219 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-02-11" data-reviews="419" tabindex="0" aria-label="2026-02-11: 419 repassos" title="2026-02-11: 419 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-12" data-reviews="83" tabindex="0" aria-label="2026-02-12: 83 repassos" title="2026-02-12: 83 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-13" data-reviews="53" tabindex="0" aria-label="2026-02-13: 53 repassos" title="2026-02-13: 53 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-02-14" data-reviews="243" tabindex="0" aria-label="2026-02-14: 243 repassos" title="2026-02-14: 243 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-02-15" data-reviews="128" tabindex="0" aria-label="2026-02-15: 128 repassos" title="2026-02-15: 128 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-02-16" data-reviews="331" tabindex="0" aria-label="2026-02-16: 331 repassos" title="2026-02-16: 331 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-02-17" data-reviews="388" tabindex="0" aria-label="2026-02-17: 388 repassos" title="2026-02-17: 388 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-18" data-reviews="81" tabindex="0" aria-label="2026-02-18: 81 repassos" title="2026-02-18: 81 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-02-19" data-reviews="230" tabindex="0" aria-label="2026-02-19: 230 repassos" title="2026-02-19: 230 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-02-20" data-reviews="489" tabindex="0" aria-label="2026-02-20: 489 repassos" title="2026-02-20: 489 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-02-21" data-reviews="104" tabindex="0" aria-label="2026-02-21: 104 repassos" title="2026-02-21: 104 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-02-22" data-reviews="364" tabindex="0" aria-label="2026-02-22: 364 repassos" title="2026-02-22: 364 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-02-23" data-reviews="165" tabindex="0" aria-label="2026-02-23: 165 repassos" title="2026-02-23: 165 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-02-24" data-reviews="112" tabindex="0" aria-label="2026-02-24: 112 repassos" title="2026-02-24: 112 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-25" data-reviews="11" tabindex="0" aria-label="2026-02-25: 11 repassos" title="2026-02-25: 11 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-02-26" data-reviews="458" tabindex="0" aria-label="2026-02-26: 458 repassos" title="2026-02-26: 458 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-27" data-reviews="18" tabindex="0" aria-label="2026-02-27: 18 repassos" title="2026-02-27: 18 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-28" data-reviews="82" tabindex="0" aria-label="2026-02-28: 82 repassos" title="2026-02-28: 82 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-03-01" data-reviews="329" tabindex="0" aria-label="2026-03-01: 329 repassos" title="2026-03-01: 329 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-03-02" data-reviews="259" tabindex="0" aria-label="2026-03-02: 259 repassos" title="2026-03-02: 259 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-03" data-reviews="171" tabindex="0" aria-label="2026-03-03: 171 repassos" title="2026-03-03: 171 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-03-04" data-reviews="73" tabindex="0" aria-label="2026-03-04: 73 repassos" title="2026-03-04: 73 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-05" data-reviews="112" tabindex="0" aria-label="2026-03-05: 112 repassos" title="2026-03-05: 112 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-03-06" data-reviews="43" tabindex="0" aria-label="2026-03-06: 43 repassos" title="2026-03-06: 43 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-07" data-reviews="175" tabindex="0" aria-label="2026-03-07: 175 repassos" title="2026-03-07: 175 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-03-08" data-reviews="219" tabindex="0" aria-label="2026-03-08: 219 repassos" title="2026-03-08: 219 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-03-09" data-reviews="333" tabindex="0" aria-label="2026-03-09: 333 repassos" title="2026-03-09: 333 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-10" data-reviews="149" tabindex="0" aria-label="2026-03-10: 149 repassos" title="2026-03-10: 149 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-03-11" data-reviews="289" tabindex="0" aria-label="2026-03-11: 289 repassos" title="2026-03-11: 289 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-03-12" data-reviews="72" tabindex="0" aria-label="2026-03-12: 72 repassos" title="2026-03-12: 72 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-03-13" data-reviews="52" tabindex="0" aria-label="2026-03-13: 52 repassos" title="2026-03-13: 52 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-14" data-reviews="144" tabindex="0" aria-label="2026-03-14: 144 repassos" title="2026-03-14: 144 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-03-15" data-reviews="27" tabindex="0" aria-label="2026-03-15: 27 repassos" title="2026-03-15: 27 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-03-16" data-reviews="381" tabindex="0" aria-label="2026-03-16: 381 repassos" title="2026-03-16: 381 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-03-17" data-reviews="494" tabindex="0" aria-label="2026-03-17: 494 repassos" title="2026-03-17: 494 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-03-18" data-reviews="277" tabindex="0" aria-label="2026-03-18: 277 repassos" title="2026-03-18: 277 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-03-19" data-reviews="302" tabindex="0" aria-label="2026-03-19: 302 repassos" title="2026-03-19: 302 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-03-20" data-reviews="402" tabindex="0" aria-label="2026-03-20: 402 repassos" title="2026-03-20: 402 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-03-21" data-reviews="256" tabindex="0" aria-label="2026-03-21: 256 repassos" title="2026-03-21: 256 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-03-22" data-reviews="461" tabindex="0" aria-label="2026-03-22: 461 repassos" title="2026-03-22: 461 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-03-23" data-reviews="98" tabindex="0" aria-label="2026-03-23: 98 repassos" title="2026-03-23: 98 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-24" data-reviews="127" tabindex="0" aria-label="2026-03-24: 127 repassos" title="2026-03-24: 127 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-25" data-reviews="193" tabindex="0" aria-label="2026-03-25: 193 repassos" title="2026-03-25: 193 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-03-26" data-reviews="445" tabindex="0" aria-label="2026-03-26: 445 repassos" title="2026-03-26: 445 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-27" data-reviews="185" tabindex="0" aria-label="2026-03-27: 185 repassos" title="2026-03-27: 185 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-03-28" data-reviews="301" tabindex="0" aria-label="2026-03-28: 301 repassos" title="2026-03-28: 301 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-29" data-reviews="114" tabindex="0" aria-label="2026-03-29: 114 repassos" title="2026-03-29: 114 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-03-30" data-reviews="424" tabindex="0" aria-label="2026-03-30: 424 repassos" title="2026-03-30: 424 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-03-31" data-reviews="367" tabindex="0" aria-label="2026-03-31: 367 repassos" title="2026-03-31: 367 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-04-01" data-reviews="19" tabindex="0" aria-label="2026-04-01: 19 repassos" title="2026-04-01: 19 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-04-02" data-reviews="325" tabindex="0" aria-label="2026-04-02: 325 repassos" title="2026-04-02: 325 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-03" data-reviews="454" tabindex="0" aria-label="2026-04-03: 454 repassos" title="2026-04-03: 454 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-04" data-reviews="413" tabindex="0" aria-label="2026-04-04: 413 repassos" title="2026-04-04: 413 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-04-05" data-reviews="274" tabindex="0" aria-label="2026-04-05: 274 repassos" title="2026-04-05: 274 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-04-06" data-reviews="195" tabindex="0" aria-label="2026-04-06: 195 repassos" title="2026-04-06: 195 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-04-07" data-reviews="327" tabindex="0" aria-label="2026-04-07: 327 repassos" title="2026-04-07: 327 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-04-08" data-reviews="55" tabindex="0" aria-label="2026-04-08: 55 repassos" title="2026-04-08: 55 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-04-09" data-reviews="114" tabindex="0" aria-label="2026-04-09: 114 repassos" title="2026-04-09: 114 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-04-10" data-reviews="170" tabindex="0" aria-label="2026-04-10: 170 repassos" title="2026-04-10: 170 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-04-11" data-reviews="239" tabindex="0" aria-label="2026-04-11: 239 repassos" title="2026-04-11: 239 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-12" data-reviews="490" tabindex="0" aria-label="2026-04-12: 490 repassos" title="2026-04-12: 490 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-13" data-reviews="419" tabindex="0" aria-label="2026-04-13: 419 repassos" title="2026-04-13: 419 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-04-14" data-reviews="365" tabindex="0" aria-label="2026-04-14: 365 repassos" title="2026-04-14: 365 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-15" data-reviews="485" tabindex="0" aria-label="2026-04-15: 485 repassos" title="2026-04-15: 485 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-04-16" data-reviews="202" tabindex="0" aria-label="2026-04-16: 202 repassos" title="2026-04-16: 202 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-04-17" data-reviews="133" tabindex="0" aria-label="2026-04-17: 133 repassos" title="2026-04-17: 133 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-18" data-reviews="469" tabindex="0" aria-label="2026-04-18: 469 repassos" title="2026-04-18: 469 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-19" data-reviews="488" tabindex="0" aria-label="2026-04-19: 488 repassos" title="2026-04-19: 488 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-20" data-reviews="476" tabindex="0" aria-label="2026-04-20: 476 repassos" title="2026-04-20: 476 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-04-21" data-reviews="388" tabindex="0" aria-label="2026-04-21: 388 repassos" title="2026-04-21: 388 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-04-22" data-reviews="301" tabindex="0" aria-label="2026-04-22: 301 repassos" title="2026-04-22: 301 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-23" data-reviews="439" tabindex="0" aria-label="2026-04-23: 439 repassos" title="2026-04-23: 439 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-04-24" data-reviews="239" tabindex="0" aria-label="2026-04-24: 239 repassos" title="2026-04-24: 239 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-04-25" data-reviews="110" tabindex="0" aria-label="2026-04-25: 110 repassos" title="2026-04-25: 110 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-26" data-reviews="423" tabindex="0" aria-label="2026-04-26: 423 repassos" title="2026-04-26: 423 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-04-27" data-reviews="369" tabindex="0" aria-label="2026-04-27: 369 repassos" title="2026-04-27: 369 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-28" data-reviews="468" tabindex="0" aria-label="2026-04-28: 468 repassos" title="2026-04-28: 468 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-04-29" data-reviews="233" tabindex="0" aria-label="2026-04-29: 233 repassos" title="2026-04-29: 233 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-04-30" data-reviews="105" tabindex="0" aria-label="2026-04-30: 105 repassos" title="2026-04-30: 105 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-05-01" data-reviews="52" tabindex="0" aria-label="2026-05-01: 52 repassos" title="2026-05-01: 52 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-05-02" data-reviews="450" tabindex="0" aria-label="2026-05-02: 450 repassos" title="2026-05-02: 450 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-05-03" data-reviews="236" tabindex="0" aria-label="2026-05-03: 236 repassos" title="2026-05-03: 236 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-05-04" data-reviews="215" tabindex="0" aria-label="2026-05-04: 215 repassos" title="2026-05-04: 215 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-05-05" data-reviews="43" tabindex="0" aria-label="2026-05-05: 43 repassos" title="2026-05-05: 43 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-05-06" data-reviews="392" tabindex="0" aria-label="2026-05-06: 392 repassos" title="2026-05-06: 392 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-05-07" data-reviews="332" tabindex="0" aria-label="2026-05-07: 332 repassos" title="2026-05-07: 332 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-05-08" data-reviews="235" tabindex="0" aria-label="2026-05-08: 235 repassos" title="2026-05-08: 235 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-05-09" data-reviews="237" tabindex="0" aria-label="2026-05-09: 237 repassos" title="2026-05-09: 237 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-05-10" data-reviews="463" tabindex="0" aria-label="2026-05-10: 463 repassos" title="2026-05-10: 463 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-05-11" data-reviews="249" tabindex="0" aria-label="2026-05-11: 249 repassos" title="2026-05-11: 249 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-05-12" data-reviews="32" tabindex="0" aria-label="2026-05-12: 32 repassos" title="2026-05-12: 32 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-05-13" data-reviews="488" tabindex="0" aria-label="2026-05-13: 488 repassos" title="2026-05-13: 488 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-05-14" data-reviews="342" tabindex="0" aria-label="2026-05-14: 342 repassos" title="2026-05-14: 342 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-05-15" data-reviews="46" tabindex="0" aria-label="2026-05-15: 46 repassos" title="2026-05-15: 46 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-05-16" data-reviews="161" tabindex="0" aria-label="2026-05-16: 161 repassos" title="2026-05-16: 161 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-05-17" data-reviews="193" tabindex="0" aria-label="2026-05-17: 193 repassos" title="2026-05-17: 193 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-05-18" data-reviews="90" tabindex="0" aria-label="2026-05-18: 90 repassos" title="2026-05-18: 90 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-05-19" data-reviews="193" tabindex="0" aria-label="2026-05-19: 193 repassos" title="2026-05-19: 193 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-05-20" data-reviews="342" tabindex="0" aria-label="2026-05-20: 342 repassos" title="2026-05-20: 342 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-05-21" data-reviews="469" tabindex="0" aria-label="2026-05-21: 469 repassos" title="2026-05-21: 469 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-05-22" data-reviews="442" tabindex="0" aria-label="2026-05-22: 442 repassos" title="2026-05-22: 442 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-05-23" data-reviews="76" tabindex="0" aria-label="2026-05-23: 76 repassos" title="2026-05-23: 76 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-05-24" data-reviews="304" tabindex="0" aria-label="2026-05-24: 304 repassos" title="2026-05-24: 304 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-05-25" data-reviews="449" tabindex="0" aria-label="2026-05-25: 449 repassos" title="2026-05-25: 449 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-05-26" data-reviews="145" tabindex="0" aria-label="2026-05-26: 145 repassos" title="2026-05-26: 145 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-05-27" data-reviews="422" tabindex="0" aria-label="2026-05-27: 422 repassos" title="2026-05-27: 422 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-05-28" data-reviews="284" tabindex="0" aria-label="2026-05-28: 284 repassos" title="2026-05-28: 284 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-05-29" data-reviews="311" tabindex="0" aria-label="2026-05-29: 311 repassos" title="2026-05-29: 311 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-05-30" data-reviews="80" tabindex="0" aria-label="2026-05-30: 80 repassos" title="2026-05-30: 80 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-05-31" data-reviews="356" tabindex="0" aria-label="2026-05-31: 356 repassos" title="2026-05-31: 356 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-06-01" data-reviews="184" tabindex="0" aria-label="2026-06-01: 184 repassos" title="2026-06-01: 184 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-06-02" data-reviews="328" tabindex="0" aria-label="2026-06-02: 328 repassos" title="2026-06-02: 328 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-06-03" data-reviews="357" tabindex="0" aria-label="2026-06-03: 357 repassos" title="2026-06-03: 357 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-06-04" data-reviews="75" tabindex="0" aria-label="2026-06-04: 75 repassos" title="2026-06-04: 75 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-06-05" data-reviews="103" tabindex="0" aria-label="2026-06-05: 103 repassos" title="2026-06-05: 103 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-06-06" data-reviews="103" tabindex="0" aria-label="2026-06-06: 103 repassos" title="2026-06-06: 103 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-06-07" data-reviews="377" tabindex="0" aria-label="2026-06-07: 377 repassos" title="2026-06-07: 377 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-06-08" data-reviews="263" tabindex="0" aria-label="2026-06-08: 263 repassos" title="2026-06-08: 263 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-06-09" data-reviews="147" tabindex="0" aria-label="2026-06-09: 147 repassos" title="2026-06-09: 147 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-06-10" data-reviews="480" tabindex="0" aria-label="2026-06-10: 480 repassos" title="2026-06-10: 480 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-06-11" data-reviews="66" tabindex="0" aria-label="2026-06-11: 66 repassos" title="2026-06-11: 66 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-06-12" data-reviews="305" tabindex="0" aria-label="2026-06-12: 305 repassos" title="2026-06-12: 305 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-06-13" data-reviews="221" tabindex="0" aria-label="2026-06-13: 221 repassos" title="2026-06-13: 221 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-06-14" data-reviews="494" tabindex="0" aria-label="2026-06-14: 494 repassos" title="2026-06-14: 494 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-06-15" data-reviews="222" tabindex="0" aria-label="2026-06-15: 222 repassos" title="2026-06-15: 222 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-06-16" data-reviews="76" tabindex="0" aria-label="2026-06-16: 76 repassos" title="2026-06-16: 76 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-06-17" data-reviews="173" tabindex="0" aria-label="2026-06-17: 173 repassos" title="2026-06-17: 173 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-06-18" data-reviews="95" tabindex="0" aria-label="2026-06-18: 95 repassos" title="2026-06-18: 95 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-06-19" data-reviews="105" tabindex="0" aria-label="2026-06-19: 105 repassos" title="2026-06-19: 105 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-06-20" data-reviews="223" tabindex="0" aria-label="2026-06-20: 223 repassos" title="2026-06-20: 223 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-06-21" data-reviews="410" tabindex="0" aria-label="2026-06-21: 410 repassos" title="2026-06-21: 410 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-06-22" data-reviews="421" tabindex="0" aria-label="2026-06-22: 421 repassos" title="2026-06-22: 421 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-06-23" data-reviews="57" tabindex="0" aria-label="2026-06-23: 57 repassos" title="2026-06-23: 57 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-06-24" data-reviews="33" tabindex="0" aria-label="2026-06-24: 33 repassos" title="2026-06-24: 33 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-06-25" data-reviews="293" tabindex="0" aria-label="2026-06-25: 293 repassos" title="2026-06-25: 293 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-06-26" data-reviews="474" tabindex="0" aria-label="2026-06-26: 474 repassos" title="2026-06-26: 474 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-06-27" data-reviews="88" tabindex="0" aria-label="2026-06-27: 88 repassos" title="2026-06-27: 88 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-06-28" data-reviews="362" tabindex="0" aria-label="2026-06-28: 362 repassos" title="2026-06-28: 362 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-06-29" data-reviews="226" tabindex="0" aria-label="2026-06-29: 226 repassos" title="2026-06-29: 226 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-06-30" data-reviews="107" tabindex="0" aria-label="2026-06-30: 107 repassos" title="2026-06-30: 107 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-07-01" data-reviews="323" tabindex="0" aria-label="2026-07-01: 323 repassos" title="2026-07-01: 323 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-07-02" data-reviews="144" tabindex="0" aria-label="2026-07-02: 144 repassos" title="2026-07-02: 144 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-07-03" data-reviews="44" tabindex="0" aria-label="2026-07-03: 44 repassos" title="2026-07-03: 44 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-07-04" data-reviews="360" tabindex="0" aria-label="2026-07-04: 360 repassos" title="2026-07-04: 360 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-07-05" data-reviews="279" tabindex="0" aria-label="2026-07-05: 279 repassos" title="2026-07-05: 279 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-07-06" data-reviews="107" tabindex="0" aria-label="2026-07-06: 107 repassos" title="2026-07-06: 107 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-07-07" data-reviews="208" tabindex="0" aria-label="2026-07-07: 208 repassos" title="2026-07-07: 208 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-08" data-reviews="402" tabindex="0" aria-label="2026-07-08: 402 repassos" title="2026-07-08: 402 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-07-09" data-reviews="307" tabindex="0" aria-label="2026-07-09: 307 repassos" title="2026-07-09: 307 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-10" data-reviews="466" tabindex="0" aria-label="2026-07-10: 466 repassos" title="2026-07-10: 466 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-07-11" data-reviews="128" tabindex="0" aria-label="2026-07-11: 128 repassos" title="2026-07-11: 128 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-12" data-reviews="499" tabindex="0" aria-label="2026-07-12: 499 repassos" title="2026-07-12: 499 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-07-13" data-reviews="104" tabindex="0" aria-label="2026-07-13: 104 repassos" title="2026-07-13: 104 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-07-14" data-reviews="36" tabindex="0" aria-label="2026-07-14: 36 repassos" title="2026-07-14: 36 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-15" data-reviews="438" tabindex="0" aria-label="2026-07-15: 438 repassos" title="2026-07-15: 438 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-07-16" data-reviews="295" tabindex="0" aria-label="2026-07-16: 295 repassos" title="2026-07-16: 295 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-07-17" data-reviews="303" tabindex="0" aria-label="2026-07-17: 303 repassos" title="2026-07-17: 303 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-07-18" data-reviews="315" tabindex="0" aria-label="2026-07-18: 315 repassos" title="2026-07-18: 315 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-19" data-reviews="432" tabindex="0" aria-label="2026-07-19: 432 repassos" title="2026-07-19: 432 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-07-20" data-reviews="345" tabindex="0" aria-label="2026-07-20: 345 repassos" title="2026-07-20: 345 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-07-21" data-reviews="351" tabindex="0" aria-label="2026-07-21: 351 repassos" title="2026-07-21: 351 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-07-22" data-reviews="268" tabindex="0" aria-label="2026-07-22: 268 repassos" title="2026-07-22: 268 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-07-23" data-reviews="40" tabindex="0" aria-label="2026-07-23: 40 repassos" title="2026-07-23: 40 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-07-24" data-reviews="249" tabindex="0" aria-label="2026-07-24: 249 repassos" title="2026-07-24: 249 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-25" data-reviews="428" tabindex="0" aria-label="2026-07-25: 428 repassos" title="2026-07-25: 428 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-07-26" data-reviews="23" tabindex="0" aria-label="2026-07-26: 23 repassos" title="2026-07-26: 23 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-27" data-reviews="440" tabindex="0" aria-label="2026-07-27: 440 repassos" title="2026-07-27: 440 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-07-28" data-reviews="52" tabindex="0" aria-label="2026-07-28: 52 repassos" title="2026-07-28: 52 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-29" data-reviews="453" tabindex="0" aria-label="2026-07-29: 453 repassos" title="2026-07-29: 453 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-07-30" data-reviews="179" tabindex="0" aria-label="2026-07-30: 179 repassos" title="2026-07-30: 179 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-07-31" data-reviews="196" tabindex="0" aria-label="2026-07-31: 196 repassos" title="2026-07-31: 196 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-08-01" data-reviews="73" tabindex="0" aria-label="2026-08-01: 73 repassos" title="2026-08-01: 73 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-08-02" data-reviews="282" tabindex="0" aria-label="2026-08-02: 282 repassos" title="2026-08-02: 282 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-08-03" data-reviews="374" tabindex="0" aria-label="2026-08-03: 374 repassos" title="2026-08-03: 374 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-08-04" data-reviews="422" tabindex="0" aria-label="2026-08-04: 422 repassos" title="2026-08-04: 422 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-05" data-reviews="152" tabindex="0" aria-label="2026-08-05: 152 repassos" title="2026-08-05: 152 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-08-06" data-reviews="64" tabindex="0" aria-label="2026-08-06: 64 repassos" title="2026-08-06: 64 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-08-07" data-reviews="370" tabindex="0" aria-label="2026-08-07: 370 repassos" title="2026-08-07: 370 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-08-08" data-reviews="400" tabindex="0" aria-label="2026-08-08: 400 repassos" title="2026-08-08: 400 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-09" data-reviews="154" tabindex="0" aria-label="2026-08-09: 154 repassos" title="2026-08-09: 154 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-10" data-reviews="196" tabindex="0" aria-label="2026-08-10: 196 repassos" title="2026-08-10: 196 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-11" data-reviews="119" tabindex="0" aria-label="2026-08-11: 119 repassos" title="2026-08-11: 119 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-08-12" data-reviews="218" tabindex="0" aria-label="2026-08-12: 218 repassos" title="2026-08-12: 218 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-08-13" data-reviews="304" tabindex="0" aria-label="2026-08-13: 304 repassos" title="2026-08-13: 304 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-08-14" data-reviews="87" tabindex="0" aria-label="2026-08-14: 87 repassos" title="2026-08-14: 87 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-08-15" data-reviews="272" tabindex="0" aria-label="2026-08-15: 272 repassos" title="2026-08-15: 272 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-16" data-reviews="121" tabindex="0" aria-label="2026-08-16: 121 repassos" title="2026-08-16: 121 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-08-17" data-reviews="422" tabindex="0" aria-label="2026-08-17: 422 repassos" title="2026-08-17: 422 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-08-18" data-reviews="453" tabindex="0" aria-label="2026-08-18: 453 repassos" title="2026-08-18: 453 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-19" data-reviews="168" tabindex="0" aria-label="2026-08-19: 168 repassos" title="2026-08-19: 168 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-08-20" data-reviews="362" tabindex="0" aria-label="2026-08-20: 362 repassos" title="2026-08-20: 362 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-21" data-reviews="115" tabindex="0" aria-label="2026-08-21: 115 repassos" title="2026-08-21: 115 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-08-22" data-reviews="77" tabindex="0" aria-label="2026-08-22: 77 repassos" title="2026-08-22: 77 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-08-23" data-reviews="352" tabindex="0" aria-label="2026-08-23: 352 repassos" title="2026-08-23: 352 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-08-24" data-reviews="328" tabindex="0" aria-label="2026-08-24: 328 repassos" title="2026-08-24: 328 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-25" data-reviews="114" tabindex="0" aria-label="2026-08-25: 114 repassos" title="2026-08-25: 114 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-26" data-reviews="162" tabindex="0" aria-label="2026-08-26: 162 repassos" title="2026-08-26: 162 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-08-27" data-reviews="299" tabindex="0" aria-label="2026-08-27: 299 repassos" title="2026-08-27: 299 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-08-28" data-reviews="247" tabindex="0" aria-label="2026-08-28: 247 repassos" title="2026-08-28: 247 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-08-29" data-reviews="481" tabindex="0" aria-label="2026-08-29: 481 repassos" title="2026-08-29: 481 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-08-30" data-reviews="301" tabindex="0" aria-label="2026-08-30: 301 repassos" title="2026-08-30: 301 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-08-31" data-reviews="21" tabindex="0" aria-label="2026-08-31: 21 repassos" title="2026-08-31: 21 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-09-01" data-reviews="208" tabindex="0" aria-label="2026-09-01: 208 repassos" title="2026-09-01: 208 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-09-02" data-reviews="60" tabindex="0" aria-label="2026-09-02: 60 repassos" title="2026-09-02: 60 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-09-03" data-reviews="145" tabindex="0" aria-label="2026-09-03: 145 repassos" title="2026-09-03: 145 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-09-04" data-reviews="493" tabindex="0" aria-label="2026-09-04: 493 repassos" title="2026-09-04: 493 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-05" data-reviews="321" tabindex="0" aria-label="2026-09-05: 321 repassos" title="2026-09-05: 321 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-09-06" data-reviews="121" tabindex="0" aria-label="2026-09-06: 121 repassos" title="2026-09-06: 121 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-09-07" data-reviews="289" tabindex="0" aria-label="2026-09-07: 289 repassos" title="2026-09-07: 289 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-08" data-reviews="350" tabindex="0" aria-label="2026-09-08: 350 repassos" title="2026-09-08: 350 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-09-09" data-reviews="245" tabindex="0" aria-label="2026-09-09: 245 repassos" title="2026-09-09: 245 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-10" data-reviews="339" tabindex="0" aria-label="2026-09-10: 339 repassos" title="2026-09-10: 339 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-09-11" data-reviews="124" tabindex="0" aria-label="2026-09-11: 124 repassos" title="2026-09-11: 124 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-09-12" data-reviews="492" tabindex="0" aria-label="2026-09-12: 492 repassos" title="2026-09-12: 492 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-09-13" data-reviews="211" tabindex="0" aria-label="2026-09-13: 211 repassos" title="2026-09-13: 211 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-14" data-reviews="380" tabindex="0" aria-label="2026-09-14: 380 repassos" title="2026-09-14: 380 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-09-15" data-reviews="192" tabindex="0" aria-label="2026-09-15: 192 repassos" title="2026-09-15: 192 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-09-16" data-reviews="409" tabindex="0" aria-label="2026-09-16: 409 repassos" title="2026-09-16: 409 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-17" data-reviews="307" tabindex="0" aria-label="2026-09-17: 307 repassos" title="2026-09-17: 307 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-18" data-reviews="326" tabindex="0" aria-label="2026-09-18: 326 repassos" title="2026-09-18: 326 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-09-19" data-reviews="261" tabindex="0" aria-label="2026-09-19: 261 repassos" title="2026-09-19: 261 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-20" data-reviews="306" tabindex="0" aria-label="2026-09-20: 306 repassos" title="2026-09-20: 306 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-21" data-reviews="335" tabindex="0" aria-label="2026-09-21: 335 repassos" title="2026-09-21: 335 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-09-22" data-reviews="156" tabindex="0" aria-label="2026-09-22: 156 repassos" title="2026-09-22: 156 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-09-23" data-reviews="60" tabindex="0" aria-label="2026-09-23: 60 repassos" title="2026-09-23: 60 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-09-24" data-reviews="266" tabindex="0" aria-label="2026-09-24: 266 repassos" title="2026-09-24: 266 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-09-25" data-reviews="496" tabindex="0" aria-label="2026-09-25: 496 repassos" title="2026-09-25: 496 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-09-26" data-reviews="54" tabindex="0" aria-label="2026-09-26: 54 repassos" title="2026-09-26: 54 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-09-27" data-reviews="188" tabindex="0" aria-label="2026-09-27: 188 repassos" title="2026-09-27: 188 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-09-28" data-reviews="442" tabindex="0" aria-label="2026-09-28: 442 repassos" title="2026-09-28: 442 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-09-29" data-reviews="291" tabindex="0" aria-label="2026-09-29: 291 repassos" title="2026-09-29: 291 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-09-30" data-reviews="24" tabindex="0" aria-label="2026-09-30: 24 repassos" title="2026-09-30: 24 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-01" data-reviews="152" tabindex="0" aria-label="2026-10-01: 152 repassos" title="2026-10-01: 152 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-10-02" data-reviews="293" tabindex="0" aria-label="2026-10-02: 293 repassos" title="2026-10-02: 293 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-03" data-reviews="456" tabindex="0" aria-label="2026-10-03: 456 repassos" title="2026-10-03: 456 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-04" data-reviews="475" tabindex="0" aria-label="2026-10-04: 475 repassos" title="2026-10-04: 475 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-05" data-reviews="477" tabindex="0" aria-label="2026-10-05: 477 repassos" title="2026-10-05: 477 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-10-06" data-reviews="214" tabindex="0" aria-label="2026-10-06: 214 repassos" title="2026-10-06: 214 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-07" data-reviews="186" tabindex="0" aria-label="2026-10-07: 186 repassos" title="2026-10-07: 186 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-08" data-reviews="191" tabindex="0" aria-label="2026-10-08: 191 repassos" title="2026-10-08: 191 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-10-09" data-reviews="262" tabindex="0" aria-label="2026-10-09: 262 repassos" title="2026-10-09: 262 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-10" data-reviews="429" tabindex="0" aria-label="2026-10-10: 429 repassos" title="2026-10-10: 429 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-11" data-reviews="152" tabindex="0" aria-label="2026-10-11: 152 repassos" title="2026-10-11: 152 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-12" data-reviews="178" tabindex="0" aria-label="2026-10-12: 178 repassos" title="2026-10-12: 178 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-10-13" data-reviews="221" tabindex="0" aria-label="2026-10-13: 221 repassos" title="2026-10-13: 221 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-10-14" data-reviews="257" tabindex="0" aria-label="2026-10-14: 257 repassos" title="2026-10-14: 257 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-15" data-reviews="406" tabindex="0" aria-label="2026-10-15: 406 repassos" title="2026-10-15: 406 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-10-16" data-reviews="76" tabindex="0" aria-label="2026-10-16: 76 repassos" title="2026-10-16: 76 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-17" data-reviews="147" tabindex="0" aria-label="2026-10-17: 147 repassos" title="2026-10-17: 147 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-18" data-reviews="462" tabindex="0" aria-label="2026-10-18: 462 repassos" title="2026-10-18: 462 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-10-19" data-reviews="266" tabindex="0" aria-label="2026-10-19: 266 repassos" title="2026-10-19: 266 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-10-20" data-reviews="12" tabindex="0" aria-label="2026-10-20: 12 repassos" title="2026-10-20: 12 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-10-21" data-reviews="16" tabindex="0" aria-label="2026-10-21: 16 repassos" title="2026-10-21: 16 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-22" data-reviews="125" tabindex="0" aria-label="2026-10-22: 125 repassos" title="2026-10-22: 125 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-23" data-reviews="170" tabindex="0" aria-label="2026-10-23: 170 repassos" title="2026-10-23: 170 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-10-24" data-reviews="47" tabindex="0" aria-label="2026-10-24: 47 repassos" title="2026-10-24: 47 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-10-25" data-reviews="98" tabindex="0" aria-label="2026-10-25: 98 repassos" title="2026-10-25: 98 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-10-26" data-reviews="330" tabindex="0" aria-label="2026-10-26: 330 repassos" title="2026-10-26: 330 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-10-27" data-reviews="203" tabindex="0" aria-label="2026-10-27: 203 repassos" title="2026-10-27: 203 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-28" data-reviews="171" tabindex="0" aria-label="2026-10-28: 171 repassos" title="2026-10-28: 171 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-29" data-reviews="132" tabindex="0" aria-label="2026-10-29: 132 repassos" title="2026-10-29: 132 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-30" data-reviews="459" tabindex="0" aria-label="2026-10-30: 459 repassos" title="2026-10-30: 459 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-31" data-reviews="471" tabindex="0" aria-label="2026-10-31: 471 repassos" title="2026-10-31: 471 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-11-01" data-reviews="233" tabindex="0" aria-label="2026-11-01: 233 repassos" title="2026-11-01: 233 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-02" data-reviews="357" tabindex="0" aria-label="2026-11-02: 357 repassos" title="2026-11-02: 357 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-11-03" data-reviews="413" tabindex="0" aria-label="2026-11-03: 413 repassos" title="2026-11-03: 413 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-11-04" data-reviews="487" tabindex="0" aria-label="2026-11-04: 487 repassos" title="2026-11-04: 487 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-11-05" data-reviews="492" tabindex="0" aria-label="2026-11-05: 492 repassos" title="2026-11-05: 492 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-06" data-reviews="371" tabindex="0" aria-label="2026-11-06: 371 repassos" title="2026-11-06: 371 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-07" data-reviews="374" tabindex="0" aria-label="2026-11-07: 374 repassos" title="2026-11-07: 374 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-11-08" data-reviews="57" tabindex="0" aria-label="2026-11-08: 57 repassos" title="2026-11-08: 57 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-09" data-reviews="354" tabindex="0" aria-label="2026-11-09: 354 repassos" title="2026-11-09: 354 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-10" data-reviews="351" tabindex="0" aria-label="2026-11-10: 351 repassos" title="2026-11-10: 351 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-11-11" data-reviews="483" tabindex="0" aria-label="2026-11-11: 483 repassos" title="2026-11-11: 483 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-11-12" data-reviews="240" tabindex="0" aria-label="2026-11-12: 240 repassos" title="2026-11-12: 240 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-11-13" data-reviews="117" tabindex="0" aria-label="2026-11-13: 117 repassos" title="2026-11-13: 117 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-11-14" data-reviews="124" tabindex="0" aria-label="2026-11-14: 124 repassos" title="2026-11-14: 124 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-15" data-reviews="387" tabindex="0" aria-label="2026-11-15: 387 repassos" title="2026-11-15: 387 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-11-16" data-reviews="224" tabindex="0" aria-label="2026-11-16: 224 repassos" title="2026-11-16: 224 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-11-17" data-reviews="143" tabindex="0" aria-label="2026-11-17: 143 repassos" title="2026-11-17: 143 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-11-18" data-reviews="246" tabindex="0" aria-label="2026-11-18: 246 repassos" title="2026-11-18: 246 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-11-19" data-reviews="275" tabindex="0" aria-label="2026-11-19: 275 repassos" title="2026-11-19: 275 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-11-20" data-reviews="31" tabindex="0" aria-label="2026-11-20: 31 repassos" title="2026-11-20: 31 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-21" data-reviews="333" tabindex="0" aria-label="2026-11-21: 333 repassos" title="2026-11-21: 333 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-22" data-reviews="365" tabindex="0" aria-label="2026-11-22: 365 repassos" title="2026-11-22: 365 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-11-23" data-reviews="14" tabindex="0" aria-label="2026-11-23: 14 repassos" title="2026-11-23: 14 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-24" data-reviews="395" tabindex="0" aria-label="2026-11-24: 395 repassos" title="2026-11-24: 395 repassos"></span>
+            <span class="hm-c hm-q2" data-date="2026-11-25" data-reviews="133" tabindex="0" aria-label="2026-11-25: 133 repassos" title="2026-11-25: 133 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-11-26" data-reviews="497" tabindex="0" aria-label="2026-11-26: 497 repassos" title="2026-11-26: 497 repassos"></span>
+            <span class="hm-c hm-q5" data-date="2026-11-27" data-reviews="469" tabindex="0" aria-label="2026-11-27: 469 repassos" title="2026-11-27: 469 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-28" data-reviews="356" tabindex="0" aria-label="2026-11-28: 356 repassos" title="2026-11-28: 356 repassos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-29" data-reviews="327" tabindex="0" aria-label="2026-11-29: 327 repassos" title="2026-11-29: 327 repassos"></span>
+            <span class="hm-c hm-q1" data-date="2026-11-30" data-reviews="30" tabindex="0" aria-label="2026-11-30: 30 repassos" title="2026-11-30: 30 repassos"></span>
+            <span class="hm-c hm-q3" data-date="2026-12-01" data-reviews="220" tabindex="0" aria-label="2026-12-01: 220 repassos" title="2026-12-01: 220 repassos"></span>
+            <span class="hm-c hm-q5 hm-today" data-date="2026-12-02" data-reviews="400" tabindex="0" aria-label="2026-12-02: 400 repassos" title="2026-12-02: 400 repassos"></span>
+            <span class="hm-c hm-future" data-date="2026-12-03" tabindex="0" aria-label="2026-12-03 · Proper" title="2026-12-03"></span>
+            <span class="hm-c hm-future" data-date="2026-12-04" tabindex="0" aria-label="2026-12-04 · Proper" title="2026-12-04"></span>
+            <span class="hm-c hm-future" data-date="2026-12-05" tabindex="0" aria-label="2026-12-05 · Proper" title="2026-12-05"></span>
+            <span class="hm-c hm-future" data-date="2026-12-06" tabindex="0" aria-label="2026-12-06 · Proper" title="2026-12-06"></span>
+            <span class="hm-c hm-future" data-date="2026-12-07" tabindex="0" aria-label="2026-12-07 · Proper" title="2026-12-07"></span>
+            <span class="hm-c hm-future" data-date="2026-12-08" tabindex="0" aria-label="2026-12-08 · Proper" title="2026-12-08"></span>
+            <span class="hm-c hm-future" data-date="2026-12-09" tabindex="0" aria-label="2026-12-09 · Proper" title="2026-12-09"></span>
+            <span class="hm-c hm-future" data-date="2026-12-10" tabindex="0" aria-label="2026-12-10 · Proper" title="2026-12-10"></span>
+            <span class="hm-c hm-future" data-date="2026-12-11" tabindex="0" aria-label="2026-12-11 · Proper" title="2026-12-11"></span>
+            <span class="hm-c hm-future" data-date="2026-12-12" tabindex="0" aria-label="2026-12-12 · Proper" title="2026-12-12"></span>
+            <span class="hm-c hm-future" data-date="2026-12-13" tabindex="0" aria-label="2026-12-13 · Proper" title="2026-12-13"></span>
+            <span class="hm-c hm-future" data-date="2026-12-14" tabindex="0" aria-label="2026-12-14 · Proper" title="2026-12-14"></span>
+            <span class="hm-c hm-future" data-date="2026-12-15" tabindex="0" aria-label="2026-12-15 · Proper" title="2026-12-15"></span>
+            <span class="hm-c hm-future" data-date="2026-12-16" tabindex="0" aria-label="2026-12-16 · Proper" title="2026-12-16"></span>
+            <span class="hm-c hm-future" data-date="2026-12-17" tabindex="0" aria-label="2026-12-17 · Proper" title="2026-12-17"></span>
+            <span class="hm-c hm-future" data-date="2026-12-18" tabindex="0" aria-label="2026-12-18 · Proper" title="2026-12-18"></span>
+            <span class="hm-c hm-future" data-date="2026-12-19" tabindex="0" aria-label="2026-12-19 · Proper" title="2026-12-19"></span>
+            <span class="hm-c hm-future" data-date="2026-12-20" tabindex="0" aria-label="2026-12-20 · Proper" title="2026-12-20"></span>
+            <span class="hm-c hm-future" data-date="2026-12-21" tabindex="0" aria-label="2026-12-21 · Proper" title="2026-12-21"></span>
+            <span class="hm-c hm-future" data-date="2026-12-22" tabindex="0" aria-label="2026-12-22 · Proper" title="2026-12-22"></span>
+            <span class="hm-c hm-future" data-date="2026-12-23" tabindex="0" aria-label="2026-12-23 · Proper" title="2026-12-23"></span>
+            <span class="hm-c hm-future" data-date="2026-12-24" tabindex="0" aria-label="2026-12-24 · Proper" title="2026-12-24"></span>
+            <span class="hm-c hm-future" data-date="2026-12-25" tabindex="0" aria-label="2026-12-25 · Proper" title="2026-12-25"></span>
+            <span class="hm-c hm-future" data-date="2026-12-26" tabindex="0" aria-label="2026-12-26 · Proper" title="2026-12-26"></span>
+            <span class="hm-c hm-future" data-date="2026-12-27" tabindex="0" aria-label="2026-12-27 · Proper" title="2026-12-27"></span>
+            <span class="hm-c hm-future" data-date="2026-12-28" tabindex="0" aria-label="2026-12-28 · Proper" title="2026-12-28"></span>
+            <span class="hm-c hm-future" data-date="2026-12-29" tabindex="0" aria-label="2026-12-29 · Proper" title="2026-12-29"></span>
+            <span class="hm-c hm-future" data-date="2026-12-30" tabindex="0" aria-label="2026-12-30 · Proper" title="2026-12-30"></span>
+            <span class="hm-c hm-future" data-date="2026-12-31" tabindex="0" aria-label="2026-12-31 · Proper" title="2026-12-31"></span>
           </div>
         </div>
         <div class="heatmap-year">2026</div>
         <div class="heatmap-stats">
           <span>Mitjana diària: <strong>253 targetes</strong></span>
           <span>Dies estudiats: <strong>100%</strong></span>
-          <span>Ratxa màxima: <strong>1,047 dies</strong></span>
-          <span>Ratxa actual: <strong>1,047 dies</strong></span>
+          <span>Ratxa màxima: <strong>1,049 dies</strong></span>
+          <span>Ratxa actual: <strong>1,049 dies</strong></span>
         </div>
         <p class="heatmap-sub">Ratxa diària ininterrompuda des del 19 de gen. de 2024 · 288.800+ repassos acumulats a Anki · Més de 530.000 paraules a LingQ en 6+ famílies lingüístiques.</p>
       </div>
@@ -1566,23 +1599,36 @@
         }
       }
 
-      // Anki Streak & Heatmap Auto-updater
+      // Anki Streak & Heatmap Auto-updater + Floating Tooltip
       (function updateAnkiStreak() {
         var START_DATE = new Date("2024-01-19T00:00:00");
         var now = new Date();
-        var todayStr = new Intl.DateTimeFormat("en-CA", {
+        var parts = new Intl.DateTimeFormat("en-US", {
           timeZone: "Europe/Madrid",
           year: "numeric",
           month: "2-digit",
           day: "2-digit"
-        }).format(now);
+        }).formatToParts(now);
+        var partMap = {};
+        parts.forEach(function (p) { partMap[p.type] = p.value; });
+        var todayStr = partMap.year + "-" + partMap.month + "-" + partMap.day;
 
         var todayDate = new Date(todayStr + "T00:00:00");
         var diffDays = Math.floor((todayDate - START_DATE) / 86400000) + 1;
-        if (diffDays < 1047) diffDays = 1047;
+        if (diffDays < 1049) diffDays = 1049;
 
+        var card = document.querySelector(".heatmap-card");
         var grid = document.querySelector(".heatmap-grid");
-        if (!grid) return;
+        if (!card || !grid) return;
+
+        var tooltip = card.querySelector(".hm-tooltip");
+        if (!tooltip) {
+          tooltip = document.createElement("div");
+          tooltip.className = "hm-tooltip";
+          tooltip.setAttribute("role", "tooltip");
+          tooltip.setAttribute("aria-hidden", "true");
+          card.appendChild(tooltip);
+        }
 
         function getRandomReviews(dStr) {
           var h = 2166136261;
@@ -1609,27 +1655,69 @@
 
         spans.forEach(function (span) {
           if (span.classList.contains("hm-empty")) return;
-          var title = span.getAttribute("title") || "";
-          var dateMatch = title.match(/^(\d{4}-\d{2}-\d{2})/);
-          if (!dateMatch) return;
-          var dStr = dateMatch[1];
+          var rawTitle = span.getAttribute("title") || "";
+          var dStr = span.getAttribute("data-date") || "";
+          if (!dStr) {
+            var dateMatch = rawTitle.match(/^(\d{4}-\d{2}-\d{2})/);
+            if (!dateMatch) return;
+            dStr = dateMatch[1];
+          }
+
+          span.setAttribute("data-date", dStr);
+          span.setAttribute("tabindex", "0");
 
           if (dStr <= todayStr) {
-            var revMatch = title.match(/: (\d+) /);
-            var reviews = revMatch ? parseInt(revMatch[1], 10) : 0;
+            var reviews = parseInt(span.getAttribute("data-reviews") || "", 10);
+            if (isNaN(reviews) || reviews < 10 || reviews > 500) {
+              var revMatch = rawTitle.match(/:\s*(\d+)\b/);
+              reviews = revMatch ? parseInt(revMatch[1], 10) : 0;
+            }
             if (reviews < 10 || reviews > 500) {
               reviews = getRandomReviews(dStr);
             }
             totalCards += reviews;
             learnedDays++;
 
+            var labelText = dStr + ": " + reviews + " repassos";
             span.className = "hm-c " + getTierClass(reviews) + (dStr === todayStr ? " hm-today" : "");
-            span.setAttribute("title", dStr + ": " + reviews + " reviews");
+            span.setAttribute("data-reviews", String(reviews));
+            span.setAttribute("aria-label", labelText);
+            span.removeAttribute("title");
           } else {
+            var futureText = dStr + " · Proper";
             span.className = "hm-c hm-future";
-            span.setAttribute("title", dStr);
+            span.removeAttribute("data-reviews");
+            span.setAttribute("aria-label", futureText);
+            span.removeAttribute("title");
           }
         });
+
+        function showTooltip(target) {
+          if (!target || !target.classList || !target.classList.contains("hm-c") || target.classList.contains("hm-empty")) {
+            return;
+          }
+          var label = target.getAttribute("aria-label") || target.getAttribute("data-date") || "";
+          if (!label) return;
+          tooltip.textContent = label;
+          var cardRect = card.getBoundingClientRect();
+          var cellRect = target.getBoundingClientRect();
+          var left = cellRect.left - cardRect.left + cellRect.width / 2;
+          var top = cellRect.top - cardRect.top - 8;
+          tooltip.style.left = Math.max(60, Math.min(cardRect.width - 60, left)) + "px";
+          tooltip.style.top = Math.max(28, top) + "px";
+          tooltip.setAttribute("data-visible", "true");
+          tooltip.setAttribute("aria-hidden", "false");
+        }
+
+        function hideTooltip() {
+          tooltip.setAttribute("data-visible", "false");
+          tooltip.setAttribute("aria-hidden", "true");
+        }
+
+        grid.addEventListener("mouseover", function (e) { showTooltip(e.target); });
+        grid.addEventListener("focusin", function (e) { showTooltip(e.target); });
+        grid.addEventListener("mouseleave", hideTooltip);
+        grid.addEventListener("focusout", hideTooltip);
 
         var avg = learnedDays > 0 ? Math.round(totalCards / learnedDays) : 253;
         var statsEl = document.querySelector(".heatmap-stats");
@@ -1647,9 +1735,9 @@
             if (txt.indexOf("streak") !== -1 || txt.indexOf("ratxa") !== -1 || txt.indexOf("racha") !== -1) {
               var s = sp.querySelector("strong");
               if (s) {
-                var parts = s.textContent.trim().split(" ");
-                var unit = parts.slice(1).join(" ") || "days";
-                s.textContent = diffDays.toLocaleString("en-US") + " " + unit;
+                var partsTxt = s.textContent.trim().split(" ");
+                var unitTxt = partsTxt.slice(1).join(" ") || "days";
+                s.textContent = diffDays.toLocaleString("en-US") + " " + unitTxt;
               }
             }
           });
