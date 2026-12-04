@@ -42,7 +42,6 @@
 ![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Ghidra](https://img.shields.io/badge/Ghidra-E11D48?style=for-the-badge)
 ![Sage ERP](https://img.shields.io/badge/Sage_ERP-00D639?style=for-the-badge&logoColor=black)
 ![Logistics Systems](https://img.shields.io/badge/Logistics_Systems-EA580C?style=for-the-badge)
 ![Incoterms 2020](https://img.shields.io/badge/Incoterms%C2%AE_2020-0F4C81?style=for-the-badge)
