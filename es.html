@@ -774,6 +774,132 @@
       letter-spacing: 0.02em;
     }
 
+  
+    /* --- Portfolio Cards, Hero CTA & Visual Refinement --- */
+    .hero-cta-row {
+      margin-top: 1.25rem;
+      display: flex;
+      justify-content: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.7rem 1.35rem;
+      border-radius: 999px;
+      background: var(--accent, #c87a4b);
+      color: #0e1116;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .btn-primary:hover, .btn-primary:focus-visible {
+      filter: brightness(1.1);
+      transform: translateY(-1px);
+      outline: 2px solid var(--accent, #c87a4b);
+      outline-offset: 3px;
+    }
+    .projects-featured-card {
+      background: var(--surface, rgba(255,255,255,0.03));
+      border: 1px solid rgba(200, 122, 75, 0.35);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .projects-grid-2col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    @media (max-width: 768px) {
+      .projects-grid-2col {
+        grid-template-columns: 1fr;
+      }
+    }
+    .project-card {
+      background: var(--surface, rgba(255,255,255,0.03));
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .project-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .project-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+    .project-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      color: var(--text, #f1f5f9);
+      opacity: 0.85;
+    }
+    .project-card h3, .projects-featured-card h3 {
+      margin: 0;
+      font-size: 1.08rem;
+      color: var(--text, #f8fafc);
+    }
+    .project-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.18);
+      color: var(--muted, #cbd5e1);
+      white-space: nowrap;
+    }
+    .project-card p, .projects-featured-card p {
+      margin: 0;
+      font-size: 0.93rem;
+      line-height: 1.55;
+      color: var(--muted, #cbd5e1);
+    }
+    .project-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: var(--accent, #c87a4b);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      margin-top: 0.25rem;
+    }
+    .project-action:hover, .project-action:focus-visible {
+      text-decoration: underline;
+    }
+    .side-projects-compact {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 1.25rem;
+    }
+    .side-projects-compact h3 {
+      font-size: 1rem;
+      margin-bottom: 0.75rem;
+      color: var(--text, #f8fafc);
+    }
+    .side-projects-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem 1.25rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.9rem;
+    }
+
   </style>
 </head>
 <body>
@@ -822,8 +948,9 @@
         </div>
         <p id="greek-greeting" class="greek-greeting">Καλησπέρα!</p>
         <h1 id="main-content" tabindex="-1">José Hipólito Baez</h1>
-        <p class="hero-role">Finanzas Marítimas · Compras Corporativas · Analítica de Supply Chain e IA</p>
+        <p class="hero-role">Comercio Internacional y Logística Portuaria</p>
         <p class="hero-affiliation">Fundació UAB (Dual Intensiva) · Forma't al Port · Terrassa, Barcelona</p>
+        <div class="hero-cta-row"><a class="btn-primary" href="#projects">Ver proyectos</a></div>
         <div class="social-circles" aria-label="Links">
           <a class="social-circle" href="mailto:hipolitobaez223@gmail.com" aria-label="Email" title="Email"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
           <a class="social-circle" href="https://github.com/HipolitoB" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></a>
@@ -859,8 +986,16 @@
       </div>
       <h3 class="subsection-title">Certificados y Credenciales Planificadas</h3>
 
-      <h4 class="cert-group-title">Completados (13)</h4>
+      <h4 class="cert-group-title">Completados (14)</h4>
       <div class="cert-grid">
+        <article class="cert-card">
+          <h4>Port Virtual Lab (PVL)</h4>
+          <p class="meta">Escola Europea - Intermodal Transport · AQUA TEAM 5037</p>
+          <p class="meta"><a class="inline-link" href="https://github.com/HipolitoB/ai-learning-log/blob/main/port-virtual-lab/aqua-team-5037-pvl-notes.md" target="_blank" rel="noopener noreferrer">Leer notas del proyecto</a></p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Completado</span>
+          </div>
+        </article>
         <article class="cert-card">
           <h4>AI Fluency: Framework and foundations</h4>
           <p class="meta">Anthropic Academy</p>
@@ -968,13 +1103,6 @@
       <h4 class="cert-group-title">En Curso (4)</h4>
       <div class="cert-grid">
         <article class="cert-card">
-          <h4>Port Virtual Lab (PVL)</h4>
-          <p class="meta">Escola Europea · Simulación Intermodal</p>
-          <div class="cert-card-footer">
-            <span class="cert-badge">Nov.–Dic. 2026</span>
-          </div>
-        </article>
-        <article class="cert-card">
           <h4>Maritime Shipping &amp; Logistics</h4>
           <p class="meta">Great Learning Academy · 3,75 h</p>
           <div class="cert-card-footer">
@@ -1053,45 +1181,92 @@
         </article>
       </div>
     </section>
-
-    <section id="web-projects">
-      <h2>Proyectos Web Actuales</h2>
-      <ul class="clean-list" role="list">
-        <li>
-          <h3><a class="inline-link" href="https://origenandino.base44.app" target="_blank" rel="noopener noreferrer">Origen Andino (Aplicación Web Base44)</a></h3>
-          <p>Plataforma multilingüe activa para exportación de vinos de altura de Salta con analítica UE/Reino Unido, quiz de maridaje, seguimiento de envíos y checkout localizado ES/RO/GB (<a class="inline-link" href="https://origenandino.base44.app" target="_blank" rel="noopener noreferrer">origenandino.base44.app</a>).</p>
-        </li>
-        <li>
-          <h3><a class="inline-link" href="https://github.com/HipolitoB/rosario-bz-website" target="_blank" rel="noopener noreferrer">Rosario BZ — Catálogo Textil B2B y Presupuestos MOQ</a></h3>
-          <p>Tienda B2B en español y calculadora de presupuestos para uniformes escolares con filtros de producto, pruebas unitarias y CI en GitHub Actions.</p>
-        </li>
-        <li>
-          <h3><a class="inline-link" href="https://github.com/HipolitoB/vins-andins" target="_blank" rel="noopener noreferrer">Vins Andins — Atlas de Exportación y Depósito Aduanero (Salta → UE)</a></h3>
-          <p>Dossier interactivo de exportación a la UE, Rumanía y Reino Unido con cálculo de impuestos especiales, cumplimiento RetuRO SGR y fichas de bodegas.</p>
-        </li>
-      </ul>
-    </section>
-
     <section id="projects">
+      <span id="web-projects"></span>
       <h2>Proyectos y Trabajo Técnico</h2>
-      <ul class="clean-list" role="list">
-        <li>
-          <h3><a class="inline-link" href="https://github.com/HipolitoB/boxcheck" target="_blank" rel="noopener noreferrer">boxcheck — Validador CLI de Packing List y Carga de Contenedores (Zero Dependencies)</a></h3>
-          <p>CLI en Python puro (solo biblioteca estándar) que valida packing lists en CSV frente a límites ISO de contenedores (<code>20' DV</code>, <code>40' DV</code>, <code>40' HC</code>), calcula el peso tarifario real vs. volumétrico (marítimo LCL <code>1.000 kg/CBM</code> y aéreo <code>167 kg/CBM</code>), verifica códigos HS de 6–10 dígitos y genera tablas ASCII o <code>--json</code> con <code>7/7</code> pruebas unitarias y CI en GitHub Actions.</p>
-        </li>
-        <li>
-          <h3><a class="inline-link" href="https://github.com/HipolitoB/ai-learning-log" target="_blank" rel="noopener noreferrer">ai-learning-log — Analítica Marítima e Ingeniería de IA</a></h3>
-          <p>Incluye herramientas marítimas en Python ya publicadas — <a class="inline-link" href="https://github.com/HipolitoB/ai-learning-log/blob/main/shipping-projects/po-invoice-reconciliation/reconcile_3way.py" target="_blank" rel="noopener noreferrer">Motor de Conciliación a 3 Vías (PO, B/L y Factura)</a>, <a class="inline-link" href="https://github.com/HipolitoB/ai-learning-log/blob/main/shipping-projects/voyage-tce-eu-ets-simulator/tce_eu_ets_simulator.py" target="_blank" rel="noopener noreferrer">Simulador de Fletamento TCE y Carbono EU-ETS 2026</a> y <a class="inline-link" href="https://github.com/HipolitoB/ai-learning-log/blob/main/shipping-projects/container-demurrage-tracker/demurrage_tracker.py" target="_blank" rel="noopener noreferrer">Monitor de Exposición a Demoras de Contenedores (Demurrage)</a> — junto con los <a class="inline-link" href="https://github.com/HipolitoB/ai-learning-log/blob/main/port-virtual-lab/aqua-team-5037-pvl-notes.md" target="_blank" rel="noopener noreferrer">Apuntes de Port Virtual Lab (AQUA TEAM 5037)</a>, optimizadores de rutas CO₂ y registros de estudio de IA.</p>
-        </li>
-        <li>
-          <h3><a class="inline-link" href="https://github.com/HipolitoB/calculadora-croissant" target="_blank" rel="noopener noreferrer">calculadora-croissant — Cápsula 2023 vs. Refactor AST 2026</a></h3>
-          <p>Conserva el proyecto original de Domestika en Tkinter (2023) junto a una refactorización orientada a objetos de 2026 con evaluador seguro vía <code>ast.parse</code>, memoria de estado estilo Casio <code>ANS</code> y <code>10/10</code> pruebas unitarias superadas.</p>
-        </li>
-        <li>
-          <h3><a class="inline-link" href="https://github.com/HipolitoB/sefaria-quote-cli" target="_blank" rel="noopener noreferrer">sefaria-quote-cli — Cliente CLI Multilingüe de la API de Sefaria</a></h3>
-          <p>Cliente CLI ligero en Python que consulta la API REST pública de Sefaria para obtener pasajes en hebreo e inglés con limpieza HTML, respaldo <code>/api/v3/texts</code> y el traductor difuso <em>Linguae Universale</em> para ~100 idiomas.</p>
-        </li>
-      </ul>
+
+      <article class="projects-featured-card">
+        <div class="project-card-header">
+          <div class="project-title-wrap"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M12 10v4"/><path d="M12 2v3"/></svg><h3>Port Virtual Lab (PVL) — AQUA TEAM 5037</h3></div>
+          <span class="project-badge">Simulación</span>
+        </div>
+        <p>Simulación multimodal Beirut–Barcelona (LBBEY → ESBCN) de 1.200 portátiles HP (480.000 € CIP) ejecutada como Playforwarding Logistics.</p>
+        <p><strong>Contribución documentada:</strong> Ingeniería de embalaje Plan B (-30 %, 895 € ahorrados; 5 palés frente a 10), despacho TARIC/H1, seguro 110 % ICC-A y análisis EcoTransIT WTW CO₂e.</p>
+        <a class="project-action" href="https://github.com/HipolitoB/ai-learning-log/blob/main/port-virtual-lab/aqua-team-5037-pvl-notes.md" target="_blank" rel="noopener noreferrer">Leer notas del proyecto →</a>
+      </article>
+
+      <div class="projects-grid-2col">
+        <article class="project-card">
+          <div>
+            <div class="project-card-header">
+              <div class="project-title-wrap"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 7.7c0-.6-.4-1.2-.8-1.5l-6.3-3.9a1.72 1.72 0 0 0-1.7 0l-10.3 6c-.5.2-.9.8-.9 1.4v6.6c0 .5.4 1.2.8 1.5l6.3 3.9a1.72 1.72 0 0 0 1.7 0l10.3-6c.5-.3.9-1 .9-1.5Z"/><path d="M10 21.9V14L2.1 9.1"/><path d="m10 14 11.9-6.9"/><path d="M14 19.8v-8.1"/><path d="M18 17.5V9.4"/></svg><h3>boxcheck</h3></div>
+              <span class="project-badge">Prototipo / CLI</span>
+            </div>
+            <p>CLI en Python sin dependencias que valida packing lists CSV frente a límites ISO (20' DV, 40' DV, 40' HC).</p>
+            <p><strong>Función clave:</strong> Calcula peso real vs. volumétrico (1.000 kg/CBM marítimo, 167 kg/CBM aéreo) con 7/7 tests unitarios.</p>
+          </div>
+          <a class="project-action" href="https://github.com/HipolitoB/boxcheck" target="_blank" rel="noopener noreferrer">Ver código →</a>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-card-header">
+              <div class="project-title-wrap"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg><h3>Maritime Analytics Toolkit</h3></div>
+              <span class="project-badge">Simulación / Prototipos</span>
+            </div>
+            <p>Suite operativa marítima en Python dentro de <code>ai-learning-log</code> sobre economía de viaje, demoras y conciliación ERP.</p>
+            <p><strong>Función clave:</strong> Incluye Conciliación PO 3-Way, Simulador TCE &amp; EU-ETS 2026 y Rastreador de Demoras.</p>
+          </div>
+          <a class="project-action" href="https://github.com/HipolitoB/ai-learning-log" target="_blank" rel="noopener noreferrer">Ver código →</a>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-card-header">
+              <div class="project-title-wrap"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/></svg><h3>Rosario BZ B2B Quote Builder</h3></div>
+              <span class="project-badge">Demo / Prototipo</span>
+            </div>
+            <p>Catálogo textil B2B y cotizador de uniformes institucionales con precios dinámicos por MOQ.</p>
+            <p><strong>Función clave:</strong> Filtrado de catálogo, cálculo automático de tramos MOQ, tests unitarios y CI en GitHub Actions.</p>
+          </div>
+          <a class="project-action" href="https://github.com/HipolitoB/rosario-bz-website" target="_blank" rel="noopener noreferrer">Ver código →</a>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-card-header">
+              <div class="project-title-wrap"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/></svg><h3>Origen Andino</h3></div>
+              <span class="project-badge">App en vivo</span>
+            </div>
+            <p>Plataforma multilingüe en producción para exportación de vinos de altura de Salta con analítica UE/RU y checkout ES/RO/GB.</p>
+            <p><strong>Función clave:</strong> Basada en el dossier de costes en destino y depósito fiscal de <a class="inline-link" href="https://github.com/HipolitoB/vins-andins" target="_blank" rel="noopener noreferrer">Vins Andins</a>.</p>
+          </div>
+          <a class="project-action" href="https://origenandino.base44.app" target="_blank" rel="noopener noreferrer">Abrir demo →</a>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-card-header">
+              <div class="project-title-wrap"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg><h3>Charterparty / RFQ Pre-Audit Validator</h3></div>
+              <span class="project-badge">Prototipo / CLI</span>
+            </div>
+            <p>Validador Python que detecta cláusulas omitidas, incoherencias de Incoterms y anomalías de coste en borradores de fletamento y RFQ.</p>
+            <p><strong>Función clave:</strong> Comprobaciones automáticas previas a la firma comercial.</p>
+          </div>
+          <a class="project-action" href="https://github.com/HipolitoB/ai-learning-log/blob/main/shipping-projects/charterparty-rfq-validator/charterparty_validator.py" target="_blank" rel="noopener noreferrer">Ver código →</a>
+        </article>
+      </div>
+
+      <div class="side-projects-compact">
+        <h3>Proyectos Paralelos y Sistemas</h3>
+        <ul class="side-projects-list" role="list">
+          <li><a class="inline-link" href="https://github.com/HipolitoB/calculadora-croissant" target="_blank" rel="noopener noreferrer">calculadora-croissant</a> (refactor AST, 10/10 tests)</li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/sefaria-quote-cli" target="_blank" rel="noopener noreferrer">sefaria-quote-cli</a> (CLI REST API)</li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/gb-emulator" target="_blank" rel="noopener noreferrer">gb-emulator</a> (CPU/MMU SM83)</li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/kindle-interface" target="_blank" rel="noopener noreferrer">kindle-interface</a> (lector E-Ink)</li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/virtual-ram-pong" target="_blank" rel="noopener noreferrer">virtual-ram-pong</a> (256-byte RAM)</li>
+        </ul>
+      </div>
     </section>
 
     <section id="planned-certifications">
