@@ -777,9 +777,11 @@
   
     /* --- Portfolio Cards, Hero CTA & Visual Refinement --- */
     .hero-cta-row {
-      margin-top: 1.25rem;
+      width: 100%;
+      margin: 1.25rem auto 1rem;
       display: flex;
       justify-content: center;
+      align-items: center;
       gap: 0.75rem;
       flex-wrap: wrap;
     }
@@ -891,13 +893,22 @@
       color: var(--text, #f8fafc);
     }
     .side-projects-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.65rem 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 0.75rem;
       list-style: none;
       padding: 0;
       margin: 0;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
+    }
+    .side-projects-list li {
+      background: var(--surface, rgba(255,255,255,0.03));
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 10px;
+      padding: 0.75rem 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
     }
 
   </style>
