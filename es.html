@@ -521,7 +521,9 @@
 
     .heatmap-scroll {
       overflow-x: auto;
-      padding: 0.25rem 0;
+      -webkit-overflow-scrolling: touch;
+      max-width: 100%;
+      padding: 0.65rem 0.25rem 0.35rem;
     }
 
     .heatmap-grid {
@@ -530,8 +532,9 @@
       grid-auto-flow: column;
       grid-auto-columns: 11px;
       gap: 3px;
-      justify-content: center;
-      min-width: max-content;
+      justify-content: start;
+      width: max-content;
+      margin: 0 auto;
     }
 
     .hm-c {
@@ -972,7 +975,7 @@
       </div>
       <div class="summary-box">
         <h2>Perfil Profesional</h2>
-        <p>Estudiante de CFGS en Comercio Internacional en modalidad Dual Intensiva en <strong>Fundació UAB</strong> (2025–2027; promedio 1.º año 8,3/10, 2.º año ~8,7/10), seleccionado para prácticas Duales en <a class="inline-link" href="https://actiontracker.eu/" target="_blank" rel="noopener noreferrer"><strong>ActionTracker</strong></a> (Zona Franca / DFactory Barcelona — IoT portuario y logístico, geolocalización en tiempo real e inteligencia operativa), con formación operativa en el Puerto de Barcelona (<strong>Forma't al Port</strong> y PVL <strong>AQUA TEAM 5037</strong>) y seleccionado como <strong>Becario de Apoyo a la Promoción en FUAB Formació</strong> (2026–2027). En <strong>Rosario BZ</strong> gestioné compras e inventario de <strong>más de 500 SKUs</strong>, implementé conciliación a tres vías en <strong>Sage ERP</strong> (<strong>-18% de discrepancias</strong>) y automaticé reportes CSV con <strong>Python/Pandas</strong> (<strong>~4 hs/semana ahorradas</strong>). Manejo profesional activo de <strong>español</strong> (nativo C2), <strong>inglés</strong> (C2 InfoJobs Mastery / C1+), <strong>japonés</strong> (C1 · <em>keigo</em> empresarial), <strong>catalán</strong> (B2+ bilingüe), <strong>francés</strong> (B2), <strong>italiano</strong> (B2), <strong>griego</strong> (B2), <strong>chino mandarín</strong> (B1) y <strong>ruso</strong> (B1).</p>
+        <p>Estudiante de CFGS en Comercio Internacional en modalidad Dual Intensiva en <strong>Fundació UAB</strong> (2025–2027), seleccionado para prácticas Duales en <a class="inline-link" href="https://actiontracker.eu/" target="_blank" rel="noopener noreferrer"><strong>ActionTracker</strong></a> (Zona Franca / DFactory Barcelona — IoT portuario y logístico, geolocalización en tiempo real e inteligencia operativa), con formación operativa en el Puerto de Barcelona (<strong>Forma't al Port</strong> y PVL <strong>AQUA TEAM 5037</strong>) y seleccionado como <strong>Becario de Apoyo a la Promoción en FUAB Formació</strong> (2026–2027). En <strong>Rosario BZ</strong> gestioné compras e inventario de <strong>más de 500 SKUs</strong>, implementé conciliación a tres vías en <strong>Sage ERP</strong> (<strong>-18% de discrepancias</strong>) y automaticé reportes CSV con <strong>Python/Pandas</strong> (<strong>~4 hs/semana ahorradas</strong>). Manejo profesional activo de <strong>español</strong> (nativo C2), <strong>inglés</strong> (C2 InfoJobs Mastery / C1+), <strong>japonés</strong> (C1 · <em>keigo</em> empresarial), <strong>catalán</strong> (B2+ bilingüe), <strong>francés</strong> (B2), <strong>italiano</strong> (B2), <strong>griego</strong> (B2), <strong>chino mandarín</strong> (B1) y <strong>ruso</strong> (B1).</p>
       </div>
     </section>
 
@@ -982,7 +985,7 @@
         <article class="card">
           <h3>CFGS Comercio Internacional (Dual Intensiva)</h3>
           <p class="meta">Fundació UAB · 2025–2027 · Bilingüe (CA/EN)</p>
-          <p>1.º año: <strong>8,3/10</strong> · 2.º año: <strong>~8,7/10</strong>. Incoterms® 2020, gestión aduanera (DUA), compras internacionales, logística de transporte y financiamiento.</p>
+          <p>Incoterms® 2020, gestión aduanera (DUA), compras internacionales, logística de transporte y financiamiento.</p>
         </article>
         <article class="card">
           <h3>Forma't al Port — Puerto de Barcelona</h3>
@@ -997,7 +1000,7 @@
       </div>
       <h3 class="subsection-title">Certificados y Credenciales Planificadas</h3>
 
-      <h4 class="cert-group-title">Completados (16)</h4>
+      <h4 class="cert-group-title">Completados (17)</h4>
       <div class="cert-grid">
         <article class="cert-card">
           <h4>Port Virtual Lab (PVL)</h4>
@@ -1077,6 +1080,14 @@
           <div class="cert-card-footer">
             <span class="cert-badge cert-badge--done">Dec 2026</span>
             <a href="https://github.com/HipolitoB/study-notes/blob/main/anthropic-academy/claude-platform-101/study-notes.md" target="_blank" rel="noopener noreferrer">Notas de estudio</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Claude 101</h4>
+          <p class="meta">Anthropic Academy</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Dic 2026</span>
+            <a href="https://academy.claude.com/verify/efa6c413c50049c77759718d0aeb46e6" target="_blank" rel="noopener noreferrer">Verificar</a>
           </div>
         </article>
         <article class="cert-card">
@@ -1174,8 +1185,8 @@
 
     <section id="highlights">
       <h2>Experiencia Verificada y Perfil Técnico</h2>
-      <div class="grid">
-        <article class="card">
+      <div class="projects-grid-2col">
+        <article class="project-card">
           <h3>ActionTracker — Prácticas Duales en Logística e IoT Portuario</h3>
           <p class="meta">ActionTracker Solutions S.L. · Zona Franca / DFactory Barcelona · 2026–2027</p>
           <ul>
@@ -1183,7 +1194,7 @@
             <li>Apoyo en soluciones de geolocalización en tiempo real, geofencing e inteligencia operativa (<em>OnBrain</em>) para puertos, flotas y logística industrial.</li>
           </ul>
         </article>
-        <article class="card">
+        <article class="project-card">
           <h3>Rosario BZ — Soporte Operativo, Catálogo y Tienda Digital</h3>
           <p class="meta">Uniformes Escolares · Deán Funes 595, Salta, Argentina · 2023–2025</p>
           <ul>
@@ -1192,7 +1203,7 @@
             <li>Estructuración web y de catálogo digital para <a class="inline-link" href="https://rosariobz.com" target="_blank" rel="noopener noreferrer">rosariobz.com</a> junto con trabajo multilingüe, editorial y de locución.</li>
           </ul>
         </article>
-        <article class="card">
+        <article class="project-card">
           <h3>FUAB Formació y Valuación de Negocio</h3>
           <p class="meta">Trayectoria Institucional y Analítica · 2026–2027</p>
           <ul>
@@ -1200,7 +1211,7 @@
             <li>Autor de la <strong>Valuación de Salida Rosario BZ v3.0</strong> y auditoría de 17 máquinas industriales.</li>
           </ul>
         </article>
-        <article class="card">
+        <article class="project-card">
           <h3>Herramientas Técnicas y de Comunicación</h3>
           <p class="meta">Analítica · Sistemas · Comercio · Medios</p>
           <p>Python, C, C++, Pandas, OpenPyXL, Excel Avanzado, Microsoft Word, Sage ERP, Sistemas Logísticos, Git/GitHub, Canva y Edición de Video (canal de YouTube con +1.000 suscriptores).</p>
@@ -1283,9 +1294,15 @@
         </article>
       </div>
 
-      <div class="side-projects-compact">
+      <div class="side-projects-compact" id="fun-projects">
         <h3>Proyectos Hobby</h3>
         <ul class="side-projects-list" role="list">
+          <li><a class="inline-link" href="https://github.com/HipolitoB/arkhjalisme" target="_blank" rel="noopener noreferrer">arkhjalisme</a><span>Conlang, léxico CSV y CLI</span></li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/aoe2-anki-deck" target="_blank" rel="noopener noreferrer">aoe2-anki-deck</a><span>Mazo audio 2.641 cartas</span></li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/omniglot-anki-deck" target="_blank" rel="noopener noreferrer">omniglot-anki-deck</a><span>Mazos MP3 en 395+ idiomas</span></li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/lingq-youtube-batch" target="_blank" rel="noopener noreferrer">lingq-youtube-batch</a><span>Importador YouTube a LingQ</span></li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/simpsons-latino-archive" target="_blank" rel="noopener noreferrer">simpsons-latino-archive</a><span>Selector C/WASM y RSS</span></li>
+          <li><strong>Modding en Lua</strong><span>9 scripts Isaac: Rebirth</span></li>
           <li><a class="inline-link" href="https://github.com/HipolitoB/calculadora-croissant" target="_blank" rel="noopener noreferrer">calculadora-croissant</a> (refactor AST, 10/10 tests)</li>
           <li><a class="inline-link" href="https://github.com/HipolitoB/sefaria-quote-cli" target="_blank" rel="noopener noreferrer">sefaria-quote-cli</a> (CLI REST API)</li>
           <li><a class="inline-link" href="https://github.com/HipolitoB/gb-emulator" target="_blank" rel="noopener noreferrer">gb-emulator</a> (CPU/MMU SM83)</li>
@@ -1381,37 +1398,6 @@
           <div class="cert-card-footer">
             <span class="cert-badge">2028–2029</span>
           </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="fun-projects">
-      <h2>Proyectos Divertidos</h2>
-      <div class="grid">
-        <article class="card">
-          <h3><a class="inline-link" href="https://github.com/HipolitoB/arkhjalisme" target="_blank" rel="noopener noreferrer">arkhjalisme — Lengua Construida y CLI</a></h3>
-          <p class="meta">Conlang · CLI en Python y Léxico CSV</p>
-          <p>Repositorio de mi lengua construida con plantillas de fonología, ortografía, gramática y worldbuilding, léxico estructurado en CSV, traductor CLI en Python, pruebas unitarias y futura demo de Tetris localizada.</p>
-        </article>
-        <article class="card">
-          <h3><a class="inline-link" href="https://github.com/HipolitoB/aoe2-anki-deck" target="_blank" rel="noopener noreferrer">aoe2-anki-deck — Mazo de Voces de 45 Civilizaciones</a></h3>
-          <p class="meta">Repetición Espaciada · Python · API MediaWiki</p>
-          <p>Extractor de diálogos y audios de la API de Fandom MediaWiki, corrector de líneas en náhuatl clásico y latín, sincronizador LingQ CSV→TSV y empaquetador <code>.apkg</code> sin dependencias con <strong>2.641 tarjetas</strong> (<a class="inline-link" href="https://github.com/HipolitoB/aoe2-anki-deck/releases/latest" target="_blank" rel="noopener noreferrer">Descargar Releases</a>).</p>
-        </article>
-        <article class="card">
-          <h3><a class="inline-link" href="https://github.com/HipolitoB/omniglot-anki-deck" target="_blank" rel="noopener noreferrer">omniglot-anki-deck — Generador de Audio en +395 Idiomas</a></h3>
-          <p class="meta">SRS Políglota · Python Sin Dependencias</p>
-          <p>Compila frases útiles y grabaciones MP3 nativas de Omniglot en más de 395 idiomas en mazos Anki multi-subdeck (<a class="inline-link" href="https://github.com/HipolitoB/omniglot-anki-deck/releases/latest" target="_blank" rel="noopener noreferrer">Descargar .apkg 10 Idiomas · 670 Tarjetas</a>).</p>
-        </article>
-        <article class="card">
-          <h3><a class="inline-link" href="https://github.com/HipolitoB/lingq-youtube-batch" target="_blank" rel="noopener noreferrer">lingq-youtube-batch — Importador Masivo de YouTube a LingQ</a></h3>
-          <p class="meta">Automatización de Idiomas · Python · YouTube InnerTube &amp; API LingQ</p>
-          <p>Exportador por lotes que replica la extensión de LingQ: valida URLs de YouTube, detecta el idioma hablado mediante subtítulos ASR y metadatos, extrae subtítulos JSON3/TTML e importa lecciones a LingQ con control de límites y reanudación.</p>
-        </article>
-        <article class="card">
-          <h3>Modding y Scripting en Lua</h3>
-          <p class="meta">Scripting en Lua · Hooks de Eventos · The Binding of Isaac: Rebirth</p>
-          <p>Experiencia práctica en scripting con Lua desarrollando callbacks de jugabilidad, activadores de audio dinámicos, indicadores en pantalla y reemplazos de sprites como experimentos técnicos creativos.</p>
         </article>
       </div>
     </section>
@@ -1821,8 +1807,9 @@
           <h3>Comprensión Receptiva y Análisis Documental (<a class="inline-link" href="https://www.lingq.com/profile/malakies" target="_blank" rel="noopener noreferrer">LingQ</a> + Anki)</h3>
           <ul class="cert-list">
             <li><strong>Comprensión C2:</strong> Ruso (84,7k LingQ · 7,1k Anki) · Griego (71,6k LingQ · 28,0k Anki) · Francés (55,4k LingQ · 14,5k Anki) <span class="cert-badge cert-badge--done">C2</span></li>
-            <li><strong>Comprensión C1:</strong> Chino Mandarín (47,9k LingQ · 44,7k Anki) · Hebreo (45,9k LingQ) · Italiano (37,9k LingQ · 11,5k Anki) · Coreano (29,7k LingQ · 7,9k Anki) <span class="cert-badge cert-badge--done">C1</span></li>
-            <li><strong>Comprensión B2–B1:</strong> Portugués (22,5k) · Latín (20,3k) · Rumano (16,7k) · Alemán (16,6k) · Polaco (13,4k) · Checo (11,7k) · Ucraniano (9,3k) · Turco (8,5k) · Neerlandés (5,9k) <span class="cert-badge">B2–B1</span></li>
+            <li><strong>Comprensión C1:</strong> Chino Mandarín (47,9k LingQ · 44,7k Anki) · Hebreo (48,1k LingQ) · Italiano (39,9k LingQ · 11,5k Anki) · Coreano (29,7k LingQ · 7,9k Anki) <span class="cert-badge cert-badge--done">C1</span></li>
+            <li><strong>Comprensión B2–B1:</strong> Portugués (22,7k) · Latín (20,3k) · Rumano (16,7k) · Alemán (16,6k) · Polaco (13,4k) · Checo (11,7k) · Ucraniano (9,3k) · Turco (8,5k) · Neerlandés (5,9k) <span class="cert-badge">B2–B1</span></li>
+                      <li><strong>Nivel Exploratorio:</strong> Árabe (6,7k) · Eslovaco (4,2k) · Georgiano (3,1k) · Vietnamita (3,0k) · Búlgaro (2,4k) · Sueco (1,3k) · Cantonés (1,2k) · Finés (672) · +25 idiomas exploratorios <span class="cert-badge">Exploratorio</span></li>
           </ul>
         </article>
       </div>
@@ -1840,7 +1827,7 @@
   </main>
   <footer>
     <div class="container">
-      <p>José Hipólito Baez · Terrassa, Barcelona · Canonical Profile Hub</p>
+      <p>José Hipólito Baez · Terrassa, Barcelona</p>
     </div>
   </footer>
 
