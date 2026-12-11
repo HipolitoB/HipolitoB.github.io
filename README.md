@@ -1,15 +1,22 @@
-# `HipolitoB.github.io` — Portfolio (EN / ES / CA)
+# HipolitoB.github.io
 
-Live site: [`https://hipolitob.github.io/`](https://hipolitob.github.io/)
+## About
 
-Multilingual static portfolio for **José Hipólito Baez** focused on **International Trade, Port Logistics, Corporate Procurement, and Supply Chain Analytics**.
+Static multilingual portfolio (`EN` / `ES` / `CA`) for José Hipólito Baez, structured around international trade, port logistics, corporate procurement, and supply chain analytics. Live at [`https://hipolitob.github.io/`](https://hipolitob.github.io/).
 
-## Versions & Sections
-- **Languages:** English (`index.html`), Español (`es.html`), Català (`ca.html`).
-- **Highlights:** Studies & Completed Credentials (`17`), Verified Experience (*ActionTracker*, *Rosario BZ*), Featured Projects (**Port Virtual Lab**, **Origen Andino**, **`boxcheck`**, **Maritime Analytics Toolkit**, **Rosario BZ**, **Charterparty / RFQ Validator**), Compact **Hobby Projects**, Interactive **Anki Streak Heatmap**, and **LingQ (`674k+` words)** profile.
+## Features
 
-## Verification
+- **Multilingual Editions:** Full English (`index.html`), Spanish (`es.html`), and Catalan (`ca.html`) views with localized metadata and language switcher.
+- **Structured Portfolio Cards:** Highlights Port Virtual Lab, Origen Andino, `boxcheck` (Rust CLI), Maritime Analytics Toolkit, Rosario BZ, and the Charterparty / RFQ Pre-Audit Validator, plus compact Hobby Projects.
+- **Interactive Linguistic & SRS Profile:** Embeds a 365-day Anki review heatmap with custom tooltips alongside LingQ comprehension metrics across 53 languages.
+- **Automated HTML & Link Checks:** Validated on pull requests via `.github/workflows/ci.yml`.
+
+## How to Use
+
+### Local Preview
+
 ```bash
 python -m http.server 8000
 ```
-GitHub Actions runs HTML & internal anchor validation on every pull request (`.github/workflows/ci.yml`).
+
+Open `http://localhost:8000/` in a browser.
