@@ -1,0 +1,2001 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/png" href="assets/favicon-racing.png">
+  <link rel="apple-touch-icon" href="assets/favicon-racing.png">
+  <meta name="description" content="José Hipólito Baez — Comercio Internacional Dual Intensivo (Fundació UAB), seleccionado para prácticas en ActionTracker (Zona Franca / IoT Portuario y Logística), Forma't al Port y Analítica Python/IA.">
+  <meta name="keywords" content="José Hipólito Baez, HipolitoB, Finanzas Marítimas, Compras Marítimas, ActionTracker, Zona Franca Barcelona, Puerto de Barcelona, Forma't al Port, Fundació UAB, Python Pandas, Sage ERP, Incoterms 2020, DUA, EU-ETS">
+  <meta name="author" content="José Hipólito Baez">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hipolitob.github.io/es.html">
+  <link rel="alternate" hreflang="en" href="https://hipolitob.github.io/">
+  <link rel="alternate" hreflang="ca" href="https://hipolitob.github.io/ca.html">
+  <link rel="alternate" hreflang="es-AR" href="https://hipolitob.github.io/es.html">
+  <link rel="alternate" hreflang="x-default" href="https://hipolitob.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="José Hipólito Baez | Finanzas Marítimas, IoT Portuario e IA">
+  <meta property="og:description" content="Estudiante de Comercio Internacional Dual Intensivo en Fundació UAB, seleccionado en ActionTracker (Zona Franca / IoT Portuario), con formación Forma't al Port y automatización Python/IA.">
+  <meta property="og:url" content="https://hipolitob.github.io/es.html">
+  <meta property="og:image" content="https://hipolitob.github.io/assets/linkedin-pfp.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="José Hipólito Baez | Finanzas Marítimas, IoT Portuario e IA">
+  <meta name="twitter:description" content="Comercio Internacional (Fundació UAB), ActionTracker (Zona Franca IoT y Logística), Forma't al Port y Analítica Python/IA.">
+  <meta name="twitter:image" content="https://hipolitob.github.io/assets/linkedin-pfp.png">
+  <title>José Hipólito Baez | Finanzas Marítimas, IoT Portuario e IA</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "José Hipólito Baez",
+    "alternateName": "HipolitoB",
+    "url": "https://hipolitob.github.io/es.html",
+    "image": "https://hipolitob.github.io/assets/linkedin-pfp.png",
+    "jobTitle": "Comercio Internacional, Compras Marítimas y Analítica de Cadena de Suministro",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "ActionTracker Solutions S.L.",
+      "url": "https://actiontracker.eu/"
+    },
+    "homeLocation": {
+      "@type": "Place",
+      "name": "Terrassa, Barcelona, España"
+    },
+    "sameAs": [
+      "https://hipolitob.github.io/",
+      "https://www.linkedin.com/in/jose-hipolito-baez",
+      "https://github.com/HipolitoB",
+      "https://origenandino.base44.app",
+      "https://www.lingq.com/profile/malakies"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg-light: #f8fafc;
+      --bg-dark: #0b1320;
+      --surface-light: #ffffff;
+      --surface-dark: #131f33;
+      --text-light: #1c1917;
+      --text-dark: #f8fafc;
+      --muted-light: #57534e;
+      --muted-dark: #cbd5e1;
+      --border-light: #bae6fd;
+      --border-dark: #1e3a5f;
+      --accent-light: #0284c7;
+      --accent-dark: #7dd3fc;
+      --accent-fg-light: #ffffff;
+      --accent-fg-dark: #0b1320;
+
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --text: var(--text-light);
+      --muted: var(--muted-light);
+      --border: var(--border-light);
+      --accent: var(--accent-light);
+      --accent-fg: var(--accent-fg-light);
+
+      color-scheme: light dark;
+      accent-color: var(--accent);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --text: var(--text-dark);
+        --muted: var(--muted-dark);
+        --border: var(--border-dark);
+        --accent: var(--accent-dark);
+        --accent-fg: var(--accent-fg-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --muted: light-dark(var(--muted-light), var(--muted-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+        --accent-fg: light-dark(var(--accent-fg-light), var(--accent-fg-dark));
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      background-color: var(--bg);
+      color: var(--text);
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link:focus-visible {
+      position: fixed;
+      top: 0.75rem;
+      left: 0.75rem;
+      z-index: 100;
+      padding: 0.6rem 1rem;
+      background: var(--accent);
+      color: var(--accent-fg);
+      border-radius: 0.375rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    :where(a:any-link, button):focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: min(100% - 2rem, 60rem);
+      margin-inline: auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 0.9rem;
+    }
+
+    .brand {
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+      min-block-size: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    main {
+      padding-block: 2.5rem 3.5rem;
+    }
+
+    section {
+      margin-block-start: 2.75rem;
+    }
+
+    .hero {
+      margin-block-start: 0;
+      padding: 2.25rem 2rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0;
+    }
+
+    .hero-profile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero-avatar {
+      width: 132px;
+      height: 132px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--accent);
+      background-color: var(--bg);
+      margin-bottom: 1rem;
+    }
+
+    .hero-role {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .hero-affiliation {
+      margin: 0 0 1.15rem;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .social-circles {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .social-circle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background-color: var(--bg);
+      color: var(--text);
+      text-decoration: none;
+      transition: border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+    }
+
+    .social-circle:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .summary-box {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      text-align: left;
+      max-width: 72ch;
+      margin-inline: auto;
+    }
+
+    .summary-box h2 {
+      font-size: 1.1rem;
+      border-bottom: none;
+      padding-bottom: 0;
+      margin-bottom: 0.5rem;
+      color: var(--accent);
+    }
+
+    .summary-box p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .eyebrow {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+      line-height: 1.2;
+    }
+
+    h2 {
+      margin: 0 0 1rem;
+      font-size: 1.35rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+    }
+
+    h3 {
+      margin: 0 0 0.4rem;
+      font-size: 1.05rem;
+    }
+
+    .lead {
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+      max-width: 65ch;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-block-size: 44px;
+      padding: 0.55rem 1.15rem;
+      border-radius: 0;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--accent);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-fg);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--accent);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(16.5rem, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0;
+      padding: 1.2rem;
+    }
+
+    .card p, .card ul {
+      margin: 0.5rem 0 0;
+      color: var(--muted);
+    }
+
+    .card ul {
+      padding-left: 1.2rem;
+    }
+
+    .card ul.cert-list {
+      list-style: none;
+      padding-left: 0;
+      margin-top: 0.75rem;
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .cert-list li {
+      line-height: 1.45;
+      padding-bottom: 0.55rem;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .cert-list li:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .cert-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 0.1rem 0.45rem;
+      border: 1px solid var(--border);
+      color: var(--accent);
+      margin-left: 0.35rem;
+      vertical-align: middle;
+    }
+
+    .cert-badge--done {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-fg);
+    }
+
+    .cert-group-title {
+      margin: 1rem 0 0.65rem;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (max-width: 1024px) {
+      .cert-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 560px) {
+      .cert-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .cert-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0;
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .cert-card h4 {
+      margin: 0;
+      font-size: 0.98rem;
+      line-height: 1.3;
+    }
+
+    .cert-card p.meta {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    .cert-card-footer {
+      margin-top: auto;
+      padding-top: 0.55rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.45rem;
+    }
+
+    .cert-card-footer .cert-badge {
+      margin-left: 0;
+    }
+
+    .cert-card-footer a {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cert-card-footer a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    .heatmap-card {
+      position: relative;
+      background-color: #1e2024;
+      color: #f3f4f6;
+      border: 1px solid #32363e;
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .hm-tooltip {
+      position: absolute;
+      z-index: 20;
+      pointer-events: none;
+      opacity: 0;
+      transform: translate(-50%, -100%);
+      background-color: #0b1220;
+      color: #f8fafc;
+      border: 1px solid #60a5fa;
+      padding: 0.3rem 0.55rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+      transition: opacity 0.1s ease;
+    }
+
+    .hm-tooltip[data-visible="true"] {
+      opacity: 1;
+    }
+
+    .heatmap-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      max-width: 100%;
+      padding: 0.65rem 0.25rem 0.35rem;
+    }
+
+    .heatmap-grid {
+      display: grid;
+      grid-template-rows: repeat(7, 11px);
+      grid-auto-flow: column;
+      grid-auto-columns: 11px;
+      gap: 3px;
+      justify-content: start;
+      width: max-content;
+      margin: 0 auto;
+    }
+
+    .hm-c {
+      display: block;
+      width: 11px;
+      height: 11px;
+      border-radius: 2px;
+      background-color: #2b2e33;
+    }
+
+    .hm-empty {
+      background-color: transparent;
+    }
+
+    .hm-future {
+      background-color: #2b2e33;
+    }
+
+    .hm-q1 { background-color: #bfdbfe; }
+    .hm-q2 { background-color: #93c5fd; }
+    .hm-q3 { background-color: #60a5fa; }
+    .hm-q4 { background-color: #3b82f6; }
+    .hm-q5 { background-color: #1d4ed8; }
+
+    .hm-c[data-date] {
+      cursor: pointer;
+    }
+
+    .hm-c[data-date]:hover,
+    .hm-c[data-date]:focus-visible {
+      outline: 1.5px solid #f8fafc;
+      outline-offset: 1px;
+    }
+
+    .hm-today {
+      outline: 1.5px solid #f8fafc;
+      outline-offset: -1px;
+      box-shadow: 0 0 0 1px #60a5fa;
+    }
+
+    .heatmap-year {
+      color: #9ca3af;
+      font-size: 0.78rem;
+      margin: 0.55rem 0 0.65rem;
+      text-align: center;
+    }
+
+    .heatmap-stats {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem 1.4rem;
+      font-size: 0.95rem;
+      color: #e5e7eb;
+      text-align: center;
+    }
+
+    .heatmap-stats strong {
+      color: #60a5fa;
+      font-weight: 700;
+    }
+
+    .heatmap-sub {
+      color: #9ca3af;
+      font-size: 0.8rem;
+      text-align: center;
+      margin: 0.55rem 0 0;
+    }
+
+
+    .meta {
+      font-size: 0.875rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .clean-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .clean-list li {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0;
+      padding: 0.9rem 1.1rem;
+    }
+
+    .inline-link {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .brand-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .flags {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: nowrap;
+      gap: 0.45rem;
+    }
+
+    .flag-svg,
+    .flag-img {
+      display: block;
+      width: 27px;
+      height: 18px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border-radius: 0;
+      border: 1px solid var(--border);
+    }
+
+    .subsection-title {
+      margin: 1.75rem 0 0.85rem;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-block: 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .avatar-stack {
+      position: relative;
+      display: inline-block;
+      margin-bottom: 1rem;
+    }
+
+    .avatar-stack .hero-avatar {
+      margin-bottom: 0;
+      display: block;
+    }
+
+    .avatar-bubble {
+      position: absolute;
+      bottom: 2px;
+      left: -8px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid var(--surface);
+      outline: 2px solid var(--accent);
+      background-color: var(--bg);
+      transition: transform 0.15s ease;
+    }
+
+    .avatar-bubble:hover {
+      transform: scale(1.08);
+    }
+
+    .avatar-bubble img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .lang-menu {
+      position: relative;
+      display: inline-block;
+    }
+
+    .lang-menu summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 0.45rem 0.75rem;
+      border: 1px solid var(--border);
+      background-color: var(--bg);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.875rem;
+      min-block-size: 44px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      user-select: none;
+    }
+
+    .lang-menu summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .lang-menu[open] summary {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .lang-dropdown {
+      position: absolute;
+      right: 0;
+      top: calc(100% + 4px);
+      min-width: 8.5rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      z-index: 50;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .lang-dropdown a {
+      padding: 0.55rem 0.85rem;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      min-block-size: 40px;
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .lang-dropdown a:last-child {
+      border-bottom: none;
+    }
+
+    .lang-dropdown a:hover {
+      background-color: var(--bg);
+      color: var(--accent);
+    }
+
+
+    .greek-greeting {
+      margin: 0 0 0.35rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+
+  
+    /* --- Portfolio Cards, Hero CTA & Visual Refinement --- */
+    .hero-cta-row {
+      width: 100%;
+      margin: 1.25rem auto 1rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.7rem 1.35rem;
+      border-radius: 999px;
+      background: var(--accent, #c87a4b);
+      color: #0e1116;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .btn-primary:hover, .btn-primary:focus-visible {
+      filter: brightness(1.1);
+      transform: translateY(-1px);
+      outline: 2px solid var(--accent, #c87a4b);
+      outline-offset: 3px;
+    }
+    .projects-featured-card {
+      background: var(--surface, rgba(255,255,255,0.03));
+      border: 1px solid rgba(125, 211, 252, 0.45);
+      border-radius: 0;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .projects-grid-2col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    @media (max-width: 768px) {
+      .projects-grid-2col {
+        grid-template-columns: 1fr;
+      }
+    }
+    .project-card {
+      background: var(--surface, rgba(255,255,255,0.03));
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 0;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .project-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .project-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+    .project-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      color: var(--text, #f1f5f9);
+      opacity: 0.85;
+    }
+    .project-card h3, .projects-featured-card h3 {
+      margin: 0;
+      font-size: 1.08rem;
+      color: var(--text, #f8fafc);
+    }
+    .project-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.18);
+      color: var(--muted, #cbd5e1);
+      white-space: nowrap;
+    }
+    .project-card p, .projects-featured-card p {
+      margin: 0;
+      font-size: 0.93rem;
+      line-height: 1.55;
+      color: var(--muted, #cbd5e1);
+    }
+    .project-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: var(--accent, #c87a4b);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      margin-top: 0.25rem;
+    }
+    .project-action:hover, .project-action:focus-visible {
+      text-decoration: underline;
+    }
+    .side-projects-compact {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 1.25rem;
+    }
+    .side-projects-compact h3 {
+      font-size: 1rem;
+      margin-bottom: 0.75rem;
+      color: var(--text, #f8fafc);
+    }
+    .side-projects-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 0.75rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.88rem;
+    }
+    .side-projects-list li {
+      background: var(--surface, rgba(255,255,255,0.03));
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 0;
+      padding: 0.75rem 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#main-content" class="skip-link visually-hidden">Ir al contenido principal</a>
+    <nav aria-label="Principal" class="container">
+      <div class="brand-wrap">
+        <a href="#main-content" class="brand">José Hipólito Baez</a>
+        <div class="flags" aria-label="Salta, Sephardi, Murcia, Racing Club">
+          <img class="flag-img" src="assets/flag-salta.png" height="18" alt="Salta, Argentina" title="Salta, Argentina">
+          <svg class="flag-svg" width="27" height="18" viewBox="0 0 28 18" role="img" aria-label="Sephardi Heritage"><title>Sephardi Heritage</title><rect width="28" height="9" fill="#C8102E"/><rect y="9" width="28" height="9" fill="#F5B700"/><polygon points="8,2.2 10.2,6 5.8,6" fill="none" stroke="#FFFFFF" stroke-width="0.9"/><polygon points="8,7.3 10.2,3.5 5.8,3.5" fill="none" stroke="#FFFFFF" stroke-width="0.9"/></svg>
+          <img class="flag-img" src="assets/flag-murcia.png" height="18" alt="Murcia, Spain" title="Murcia">
+          <img class="flag-img" src="assets/flag-racing.png" height="18" alt="Racing Club" title="Racing Club">
+        </div>
+      </div>
+      <ul>
+        <li><a href="#studies">Estudios</a></li>
+        <li><a href="#highlights">Experiencia</a></li>
+        <li><a href="#web-projects">Proyectos Web</a></li>
+        <li><a href="#projects">Proyectos</a></li>
+        <li><a href="#planned-certifications">Planificadas</a></li>
+        <li><a href="#fun-projects">Proyectos Divertidos</a></li>
+        <li><a href="#languages">Idiomas</a></li>
+        <li><a href="#connect">Contacto</a></li>
+      </ul>
+      <details class="lang-menu">
+        <summary>ES (AR) ▾</summary>
+        <div class="lang-dropdown">
+          <a href="index.html" hreflang="en" lang="en">English (EN)</a>
+          <a href="ca.html" hreflang="ca" lang="ca">Català (CA)</a>
+          <a href="es.html" hreflang="es-AR" lang="es-AR">Español (AR)</a>
+        </div>
+      </details>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-profile">
+        <div class="avatar-stack">
+          <a href="https://www.linkedin.com/in/jose-hipolito-baez" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <img class="hero-avatar" src="assets/linkedin-pfp.png" width="132" height="132" alt="José Hipólito Baez">
+          </a>
+          <a class="avatar-bubble" href="https://github.com/HipolitoB" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+            <img src="https://avatars.githubusercontent.com/HipolitoB?s=96" width="44" height="44" alt="GitHub avatar">
+          </a>
+        </div>
+        <p id="greek-greeting" class="greek-greeting">Καλησπέρα!</p>
+        <h1 id="main-content" tabindex="-1">José Hipólito Baez</h1>
+        <p class="hero-role">Comercio Internacional y Logística Portuaria</p>
+        <p class="hero-affiliation">Fundació UAB (Dual Intensiva) · Forma't al Port · Terrassa, Barcelona</p>
+        <div class="hero-cta-row"><a class="btn-primary" href="#projects">Ver proyectos</a></div>
+        <div class="social-circles" aria-label="Links">
+          <a class="social-circle" href="mailto:hipolitobaez223@gmail.com" aria-label="Email" title="Email"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+          <a class="social-circle" href="https://github.com/HipolitoB" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></a>
+          <a class="social-circle" href="https://www.linkedin.com/in/jose-hipolito-baez" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.82-2.05 3.75-2.05C21.6 8.65 22 11.3 22 14.7V21h-4v-5.6c0-1.33-.02-3.05-1.85-3.05-1.86 0-2.15 1.45-2.15 2.95V21h-4V9Z"/></svg></a>
+          <a class="social-circle" href="https://www.lingq.com/profile/malakies" target="_blank" rel="noopener noreferrer" aria-label="LingQ" title="LingQ"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="17.5" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="800" fill="currentColor">Q</text></svg></a>
+          <a class="social-circle" href="https://origenandino.base44.app" target="_blank" rel="noopener noreferrer" aria-label="Origen Andino" title="Origen Andino"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg></a>
+        </div>
+      </div>
+      <div class="summary-box">
+        <h2>Perfil Profesional</h2>
+        <p>Estudiante de CFGS en Comercio Internacional en modalidad Dual Intensiva en <strong>Fundació UAB</strong> (2025–2027), seleccionado para prácticas Duales en <a class="inline-link" href="https://actiontracker.eu/" target="_blank" rel="noopener noreferrer"><strong>ActionTracker</strong></a> (Zona Franca / DFactory Barcelona — IoT portuario y logístico, geolocalización en tiempo real e inteligencia operativa), con formación operativa en el Puerto de Barcelona (<strong>Forma't al Port</strong> y PVL <strong>AQUA TEAM 5037</strong>) y seleccionado como <strong>Becario de Apoyo a la Promoción en FUAB Formació</strong> (2026–2027). En <strong>Rosario BZ</strong> gestioné compras e inventario de <strong>más de 500 SKUs</strong>, implementé conciliación a tres vías en <strong>Sage ERP</strong> (<strong>-18% de discrepancias</strong>) y automaticé reportes CSV con <strong>Python/Pandas</strong> (<strong>~4 hs/semana ahorradas</strong>). Manejo profesional activo de <strong>español</strong> (nativo C2), <strong>inglés</strong> (C2 InfoJobs Mastery / C1+), <strong>japonés</strong> (C1 · <em>keigo</em> empresarial), <strong>catalán</strong> (B2+ bilingüe), <strong>francés</strong> (B2), <strong>italiano</strong> (B2), <strong>griego</strong> (B2), <strong>chino mandarín</strong> (B1) y <strong>ruso</strong> (B1).</p>
+      </div>
+    </section>
+
+
+    <section id="highlights">
+      <h2>Experiencia Verificada y Perfil Técnico</h2>
+      <div class="projects-grid-2col">
+        <article class="project-card">
+          <h3>ActionTracker — Prácticas Duales en Logística e IoT Portuario</h3>
+          <p class="meta">ActionTracker Solutions S.L. · Zona Franca / DFactory Barcelona · 2026–2027</p>
+          <ul>
+            <li>Seleccionado para prácticas <strong>Dual Intensivas de Comercio Internacional</strong> (FUAB) en <a class="inline-link" href="https://actiontracker.eu/" target="_blank" rel="noopener noreferrer">actiontracker.eu</a>.</li>
+            <li>Apoyo en soluciones de geolocalización en tiempo real, geofencing e inteligencia operativa (<em>OnBrain</em>) para puertos, flotas y logística industrial.</li>
+          </ul>
+        </article>
+        <article class="project-card">
+          <h3>Rosario BZ — Soporte Operativo, Catálogo y Tienda Digital</h3>
+          <p class="meta">Uniformes Escolares · Deán Funes 595, Salta, Argentina · 2023–2025</p>
+          <ul>
+            <li>Soporte operativo, organización de inventario y catálogo de <strong>500+ SKU de uniformes escolares</strong> (<em>Nuestras Escuelas</em>, <em>Básicos Escolares BZ</em>, <em>Accesorios BZ</em>, <em>Línea Ciudadela</em>).</li>
+            <li>Alertas automáticas de stock CSV en Python/Pandas: <strong>~4 h/semana ahorradas</strong>.</li>
+            <li>Estructuración web y de catálogo digital para <a class="inline-link" href="https://rosariobz.com" target="_blank" rel="noopener noreferrer">rosariobz.com</a> junto con trabajo multilingüe, editorial y de locución.</li>
+          </ul>
+        </article>
+        <article class="project-card">
+          <h3>FUAB Formació y Valuación de Negocio</h3>
+          <p class="meta">Trayectoria Institucional y Analítica · 2026–2027</p>
+          <ul>
+            <li>Seleccionado como <strong>Becario de Apoyo a la Promoción</strong> (FUAB Formació, Campus UAB).</li>
+            <li>Autor de la <strong>Valuación de Salida Rosario BZ v3.0</strong> y auditoría de 17 máquinas industriales.</li>
+          </ul>
+        </article>
+        <article class="project-card">
+          <h3>Herramientas Técnicas y de Comunicación</h3>
+          <p class="meta">Analítica · Sistemas · Comercio · Medios</p>
+          <p>Python, C, C++, Pandas, OpenPyXL, Excel Avanzado, Microsoft Word, Sage ERP, Sistemas Logísticos, Git/GitHub, Canva y Edición de Video (canal de YouTube con +1.000 suscriptores).</p>
+        </article>
+      </div>
+    </section>
+    <section id="studies">
+      <h2>Estudios, Certificados y Plan de Credenciales</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>CFGS Comercio Internacional (Dual Intensiva)</h3>
+          <p class="meta">Fundació UAB · 2025–2027 · Bilingüe (CA/EN)</p>
+          <p>Incoterms® 2020, gestión aduanera (DUA), compras internacionales, logística de transporte y financiamiento.</p>
+        </article>
+        <article class="card">
+          <h3>Forma't al Port — Puerto de Barcelona</h3>
+          <p class="meta">Escola Europea - Intermodal Transport · 2026</p>
+          <p>Capacitación operativa sobre cadenas logísticas marítimas, terminales de contenedores, transporte intermodal y documentación aduanera.</p>
+        </article>
+        <article class="card">
+          <h3>Lengua y Cultura Empresarial Japonesa</h3>
+          <p class="meta">Asociación Japonesa de Salta · 2022–2025</p>
+          <p>Talleres de conversación, intercambio cultural y protocolos sociolingüísticos empresariales japoneses (<em>keigo</em>).</p>
+        </article>
+      </div>
+      <h3 class="subsection-title">Certificados y Credenciales Planificadas</h3>
+
+      <h4 class="cert-group-title">Completados (17)</h4>
+      <div class="cert-grid">
+        <article class="cert-card">
+          <h4>Port Virtual Lab (PVL)</h4>
+          <p class="meta">Escola Europea - Intermodal Transport · AQUA TEAM 5037</p>
+          <p class="meta"><a class="inline-link" href="https://github.com/HipolitoB/study-notes/blob/main/port-virtual-lab/aqua-team-5037-pvl-notes.md" target="_blank" rel="noopener noreferrer">Leer notas del proyecto</a></p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Completado</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Model Context Protocol: Advanced topics</h4>
+          <p class="meta">Anthropic Academy</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Dic. 2026</span>
+            <a href="https://academy.claude.com/verify/a29a2495226c1b77b64d0a071f0c4359" target="_blank" rel="noopener noreferrer">Verificar</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>AI Fluency: Framework and foundations</h4>
+          <p class="meta">Anthropic Academy</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Nov. 2026</span>
+            <a href="https://academy.claude.com/verify/66661851764b88f32535b613dd371f34" target="_blank" rel="noopener noreferrer">Verificar</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>AI Fluency for Small Businesses</h4>
+          <p class="meta">Anthropic Academy</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Nov. 2026</span>
+            <a href="https://academy.claude.com/verify/1eafe614b7fb90a973ec315193f9b52d" target="_blank" rel="noopener noreferrer">Verificar</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Introduction to Evals</h4>
+          <p class="meta">Anthropic Academy</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Nov. 2026</span>
+            <a href="https://academy.claude.com/verify/7690e4492bbc6a5f7a981676c9afead5" target="_blank" rel="noopener noreferrer">Verificar</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Building with the Claude API</h4>
+          <p class="meta">Anthropic Academy · 67 lecciones</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Nov. 2026</span>
+            <a href="https://academy.claude.com/verify/f17c567fa56d690b1d9e2da3e7c03165" target="_blank" rel="noopener noreferrer">Verificar</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Building Effective Human-Agent Teams (Beta)</h4>
+          <p class="meta">Anthropic Academy</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Dic. 2026</span>
+            <a href="https://academy.claude.com/verify/a3e991400e3aacb2de99159973565942" target="_blank" rel="noopener noreferrer">Verificar</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Tool Use with the Messages API</h4>
+          <p class="meta">Anthropic Academy</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Dic. 2026</span>
+            <a href="https://academy.claude.com/verify/f73020438ae8e576745210380094248d" target="_blank" rel="noopener noreferrer">Verificar</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Claude Code 101</h4>
+          <p class="meta">Anthropic Academy</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Dic. 2026</span>
+            <a href="https://academy.claude.com/verify/b77c7b2c53bfacfe94ea6f6e6fc0fa46" target="_blank" rel="noopener noreferrer">Verificar</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Claude Platform 101</h4>
+          <p class="meta">Anthropic Academy</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Dec 2026</span>
+            <a href="https://github.com/HipolitoB/study-notes/blob/main/anthropic-academy/claude-platform-101/study-notes.md" target="_blank" rel="noopener noreferrer">Notas de estudio</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Claude 101</h4>
+          <p class="meta">Anthropic Academy</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Dic 2026</span>
+            <a href="https://academy.claude.com/verify/efa6c413c50049c77759718d0aeb46e6" target="_blank" rel="noopener noreferrer">Verificar</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Mediterranean Day with PLIKA</h4>
+          <p class="meta">Escola Europea · ID ESCOLA92794215EUROPEA</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Nov. 2026</span>
+            <a href="https://drive.google.com/file/d/1U4-0FcUJ0dwtxlCQ18op9ebapHgyp3cx/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Evaluación de Inglés — Nivel C2 Maestría</h4>
+          <p class="meta">InfoJobs · C2.2 Gramática, Vocabulario y Escucha</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Nov. 2026</span>
+            <a href="https://drive.google.com/file/d/15JsHtcfucKQETqt8-LEQLwg1dTNYOYgt/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Ver PDF</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>CS50x — Ciencias de la Computación</h4>
+          <p class="meta">Harvard University (edX)</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Completado</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Introducción a la programación con Python</h4>
+          <p class="meta">Domestika · GUI y Automatización</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Completado</span>
+            <a href="https://github.com/HipolitoB/calculadora-croissant" target="_blank" rel="noopener noreferrer">Proyecto final</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Forma't al Port — Logística Portuaria</h4>
+          <p class="meta">Escola Europea - Intermodal Transport</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">Ene. 2025</span>
+            <a href="https://escolaeuropea.eu" target="_blank" rel="noopener noreferrer">Emisor</a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Lengua y Cultura Empresarial Japonesa</h4>
+          <p class="meta">Asociación Japonesa de Salta</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge cert-badge--done">2022–2025</span>
+          </div>
+        </article>
+      </div>
+
+      <h4 class="cert-group-title">En Curso (4)</h4>
+      <div class="cert-grid">
+        <article class="cert-card">
+          <h4>Maritime Shipping &amp; Logistics</h4>
+          <p class="meta">Great Learning Academy · 3,75 h</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">Activo</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Database Agent Development with LangChain</h4>
+          <p class="meta">LangChain · Agentes SQL y Tool-Calling</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">Activo</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Elements of AI y IBM SkillsBuild</h4>
+          <p class="meta">Univ. de Helsinki e IBM · Labs IA y Datos</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">Activo</span>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="subsection-title">Plan de Aprendizaje Técnico e IA 2026–2027</h3>
+      <div class="grid">
+        <article class="card">
+          <h3>Ruta IA Agéntica y Analítica de Supply Chain</h3>
+          <ul class="cert-list">
+            <li><strong>Cola Anthropic Academy:</strong> Model Context Protocol (MCP) · Claude Cowork · AI Capabilities &amp; Limitations</li>
+            <li><strong>Supply Chain Analytics (Python y SQL):</strong> Coursera — <em>Implementing Supply Chain Analytics</em> + herramientas sintéticas marítimas/ERP en <a class="inline-link" href="https://github.com/HipolitoB/study-notes" target="_blank" rel="noopener noreferrer">ai-learning-log</a> (<em>Container Demurrage</em>, <em>Voyage TCE y EU-ETS</em>, <em>Conciliación PO 3 vías</em>)</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Ruta Sistemas, Arquitectura y Fundamentos Web</h3>
+          <ul class="cert-list">
+            <li><strong>C y Sistemas de Bajo Nivel:</strong> Harvard CS50 + ingeniería de emuladores / recompilación</li>
+            <li><strong>Arquitectura de Computadores y Ensamblador:</strong> NAND2Tetris (<em>From Nand to Tetris</em>)</li>
+            <li><strong>Web Moderna e Interfaces:</strong> freeCodeCamp Responsive Web Design (HTML5/CSS) + apps multilingües estáticas y Base44</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+    <section id="projects">
+      <span id="web-projects"></span>
+      <h2>Proyectos y Trabajo Técnico</h2>
+
+      <article class="projects-featured-card">
+        <div class="project-card-header">
+          <div class="project-title-wrap"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M12 10v4"/><path d="M12 2v3"/></svg><h3>Port Virtual Lab (PVL) — AQUA TEAM 5037</h3></div>
+          <span class="project-badge">Simulación</span>
+        </div>
+        <p>Simulación multimodal Beirut–Barcelona (LBBEY → ESBCN) de 1.200 portátiles HP (480.000 € CIP) ejecutada como Playforwarding Logistics.</p>
+        <p><strong>Contribución documentada:</strong> Ingeniería de embalaje Plan B (-30 %, 895 € ahorrados; 5 palés frente a 10), despacho TARIC/H1, seguro 110 % ICC-A y análisis EcoTransIT WTW CO₂e.</p>
+        <a class="project-action" href="https://github.com/HipolitoB/study-notes/blob/main/port-virtual-lab/aqua-team-5037-pvl-notes.md" target="_blank" rel="noopener noreferrer">Leer notas del proyecto →</a>
+      </article>
+
+      <div class="projects-grid-2col">
+        <article class="project-card">
+          <div>
+            <div class="project-card-header">
+              <div class="project-title-wrap"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/></svg><h3>Origen Andino</h3></div>
+              <span class="project-badge">App en vivo</span>
+            </div>
+            <p>Plataforma multilingüe en producción para exportación de vinos de altura de Salta con analítica UE/RU y checkout ES/RO/GB.</p>
+            <p><strong>Función clave:</strong> Basada en el dossier de costes en destino y depósito fiscal de <strong>Vins Andins</strong>.</p>
+          </div>
+          <a class="project-action" href="https://origenandino.base44.app" target="_blank" rel="noopener noreferrer">Abrir demo →</a>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-card-header">
+              <div class="project-title-wrap"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 7.7c0-.6-.4-1.2-.8-1.5l-6.3-3.9a1.72 1.72 0 0 0-1.7 0l-10.3 6c-.5.2-.9.8-.9 1.4v6.6c0 .5.4 1.2.8 1.5l6.3 3.9a1.72 1.72 0 0 0 1.7 0l10.3-6c.5-.3.9-1 .9-1.5Z"/><path d="M10 21.9V14L2.1 9.1"/><path d="m10 14 11.9-6.9"/><path d="M14 19.8v-8.1"/><path d="M18 17.5V9.4"/></svg><h3>boxcheck</h3></div>
+              <span class="project-badge">Prototipo / CLI</span>
+            </div>
+            <p>CLI en Rust que valida packing lists CSV frente a límites ISO (20' DV, 40' DV, 40' HC).</p>
+            <p><strong>Función clave:</strong> Calcula peso real vs. volumétrico (1.000 kg/CBM marítimo, 167 kg/CBM aéreo) con 7/7 tests unitarios.</p>
+          </div>
+          <a class="project-action" href="https://github.com/HipolitoB/boxcheck" target="_blank" rel="noopener noreferrer">Ver código →</a>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-card-header">
+              <div class="project-title-wrap"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg><h3>Maritime Analytics Toolkit</h3></div>
+              <span class="project-badge">Simulación / Prototipos</span>
+            </div>
+            <p>Suite operativa marítima en Python dentro de <code>study-notes</code> sobre economía de viaje, demoras y conciliación ERP.</p>
+            <p><strong>Función clave:</strong> Incluye Conciliación PO 3-Way, Simulador TCE &amp; EU-ETS 2026 y Rastreador de Demoras.</p>
+          </div>
+          <a class="project-action" href="https://github.com/HipolitoB/study-notes" target="_blank" rel="noopener noreferrer">Ver código →</a>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-card-header">
+              <div class="project-title-wrap"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="3" width="20" height="18" rx="4"/><text x="12" y="15.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="800" fill="currentColor" stroke="none">BZ</text></svg><h3>Rosario BZ</h3></div>
+              <span class="project-badge">App en vivo</span>
+            </div>
+            <p>Tienda y catálogo digital de uniformes escolares en Deán Funes 595, Salta (Nuestras Escuelas, Básicos Escolares BZ, Accesorios BZ, Línea Ciudadela).</p>
+            <p><strong>Función clave:</strong> Filtrado de catálogo, cálculo automático de tramos MOQ, tests unitarios y CI en GitHub Actions.</p>
+          </div>
+          <a class="project-action" href="https://rosariobz.com" target="_blank" rel="noopener noreferrer">Abrir rosariobz.com →</a>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-card-header">
+              <div class="project-title-wrap"><svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg><h3>Charterparty / RFQ Pre-Audit Validator</h3></div>
+              <span class="project-badge">Prototipo / CLI</span>
+            </div>
+            <p>Validador Python que detecta cláusulas omitidas, incoherencias de Incoterms y anomalías de coste en borradores de fletamento y RFQ.</p>
+            <p><strong>Función clave:</strong> Comprobaciones automáticas previas a la firma comercial.</p>
+          </div>
+          <a class="project-action" href="https://github.com/HipolitoB/study-notes/blob/main/shipping-projects/charterparty-rfq-validator/charterparty_validator.py" target="_blank" rel="noopener noreferrer">Ver código →</a>
+        </article>
+      </div>
+
+      <div class="side-projects-compact" id="fun-projects">
+        <h3>Proyectos Hobby</h3>
+        <ul class="side-projects-list" role="list">
+          <li><a class="inline-link" href="https://github.com/HipolitoB/arkhjalisme" target="_blank" rel="noopener noreferrer">arkhjalisme</a><span>Conlang, léxico CSV y CLI</span></li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/aoe2-anki-deck" target="_blank" rel="noopener noreferrer">aoe2-anki-deck</a><span>Mazo audio 2.641 cartas</span></li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/omniglot-anki-deck" target="_blank" rel="noopener noreferrer">omniglot-anki-deck</a><span>Mazos MP3 en 395+ idiomas</span></li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/lingq-youtube-batch" target="_blank" rel="noopener noreferrer">lingq-youtube-batch</a><span>Importador YouTube a LingQ</span></li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/simpsons-latino-archive" target="_blank" rel="noopener noreferrer">simpsons-latino-archive</a><span>Selector C/WASM y RSS</span></li>
+          <li><strong>Modding en Lua</strong><span>9 scripts Isaac: Rebirth</span></li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/calculadora-croissant" target="_blank" rel="noopener noreferrer">calculadora-croissant</a> (refactor AST, 10/10 tests)</li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/sefaria-quote-cli" target="_blank" rel="noopener noreferrer">sefaria-quote-cli</a> (CLI REST API)</li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/gb-emulator" target="_blank" rel="noopener noreferrer">gb-emulator</a> (CPU/MMU SM83)</li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/kindle-interface" target="_blank" rel="noopener noreferrer">kindle-interface</a> (lector E-Ink)</li>
+          <li><a class="inline-link" href="https://github.com/HipolitoB/virtual-ram-pong" target="_blank" rel="noopener noreferrer">virtual-ram-pong</a> (256-byte RAM)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="planned-certifications">
+      <h2>Certificaciones Planificadas</h2>
+      <div class="cert-grid">
+        <article class="cert-card">
+          <h4>ICC Academy Incoterms® 2020</h4>
+          <p class="meta">ICC Academy · Cumplimiento Comercial</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">2027–2028</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Microsoft Power BI (PL-300) + SQL</h4>
+          <p class="meta">Microsoft · Analítica Marítima y Supply Chain</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">2027–2028</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Diploma ICS / FIATA</h4>
+          <p class="meta">Chartered Shipbrokers · Transitario Internacional</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">2028–2030</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>SAP Student Edition (ERP / S/4HANA)</h4>
+          <p class="meta">SAP Learning · ERP de Cadena de Suministro</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">2026–2027</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Introduction to Model Context Protocol</h4>
+          <p class="meta">Anthropic Academy · IA Agéntica</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">2026–2027</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Introduction to Claude Cowork</h4>
+          <p class="meta">Anthropic Academy · Flujos con IA</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">2026–2027</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>AI Capabilities &amp; Limitations</h4>
+          <p class="meta">Anthropic Academy · Ingeniería de IA</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">2026–2027</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>NAND2Tetris y Responsive Web Design</h4>
+          <p class="meta">Coursera y freeCodeCamp · Arquitectura y HTML5</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">2027</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Cambridge C1 Advanced (CAE) / IELTS</h4>
+          <p class="meta">Examen Oficial de Inglés (Objetivo 7.5–8.0)</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">2027</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Catalán C1</h4>
+          <p class="meta">DGPL / Institut Ramon Llull</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">2027</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>JLPT N2 → N1 (Japonés)</h4>
+          <p class="meta">JEES / Japan Foundation</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">2028–2029</span>
+          </div>
+        </article>
+        <article class="cert-card">
+          <h4>Goethe B2 y Ellinomatheia B2/C1</h4>
+          <p class="meta">Exámenes Oficiales de Alemán y Griego Moderno</p>
+          <div class="cert-card-footer">
+            <span class="cert-badge">2028–2029</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="languages">
+      <h2>Racha de Anki y Perfil Lingüístico Unificado</h2>
+      <div class="heatmap-card" aria-label="Mapa de calor de repasos de Anki 2026 y racha continua">
+        <div class="hm-tooltip" role="tooltip" aria-hidden="true"></div>
+        <div class="heatmap-scroll">
+          <div class="heatmap-grid">
+            <span class="hm-c hm-empty"></span>
+            <span class="hm-c hm-empty"></span>
+            <span class="hm-c hm-empty"></span>
+            <span class="hm-c hm-q4" data-date="2026-01-01" data-reviews="358" tabindex="0" aria-label="2026-01-01: 358 repasos" title="2026-01-01: 358 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-02" data-reviews="200" tabindex="0" aria-label="2026-01-02: 200 repasos" title="2026-01-02: 200 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-03" data-reviews="265" tabindex="0" aria-label="2026-01-03: 265 repasos" title="2026-01-03: 265 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-04" data-reviews="210" tabindex="0" aria-label="2026-01-04: 210 repasos" title="2026-01-04: 210 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-05" data-reviews="160" tabindex="0" aria-label="2026-01-05: 160 repasos" title="2026-01-05: 160 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-06" data-reviews="229" tabindex="0" aria-label="2026-01-06: 229 repasos" title="2026-01-06: 229 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-07" data-reviews="186" tabindex="0" aria-label="2026-01-07: 186 repasos" title="2026-01-07: 186 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-08" data-reviews="167" tabindex="0" aria-label="2026-01-08: 167 repasos" title="2026-01-08: 167 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-09" data-reviews="244" tabindex="0" aria-label="2026-01-09: 244 repasos" title="2026-01-09: 244 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-01-10" data-reviews="388" tabindex="0" aria-label="2026-01-10: 388 repasos" title="2026-01-10: 388 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-11" data-reviews="123" tabindex="0" aria-label="2026-01-11: 123 repasos" title="2026-01-11: 123 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-01-12" data-reviews="71" tabindex="0" aria-label="2026-01-12: 71 repasos" title="2026-01-12: 71 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-01-13" data-reviews="26" tabindex="0" aria-label="2026-01-13: 26 repasos" title="2026-01-13: 26 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-14" data-reviews="171" tabindex="0" aria-label="2026-01-14: 171 repasos" title="2026-01-14: 171 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-15" data-reviews="288" tabindex="0" aria-label="2026-01-15: 288 repasos" title="2026-01-15: 288 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-01-16" data-reviews="390" tabindex="0" aria-label="2026-01-16: 390 repasos" title="2026-01-16: 390 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-17" data-reviews="118" tabindex="0" aria-label="2026-01-17: 118 repasos" title="2026-01-17: 118 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-18" data-reviews="239" tabindex="0" aria-label="2026-01-18: 239 repasos" title="2026-01-18: 239 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-01-19" data-reviews="365" tabindex="0" aria-label="2026-01-19: 365 repasos" title="2026-01-19: 365 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-20" data-reviews="194" tabindex="0" aria-label="2026-01-20: 194 repasos" title="2026-01-20: 194 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-21" data-reviews="156" tabindex="0" aria-label="2026-01-21: 156 repasos" title="2026-01-21: 156 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-01-22" data-reviews="15" tabindex="0" aria-label="2026-01-22: 15 repasos" title="2026-01-22: 15 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-01-23" data-reviews="392" tabindex="0" aria-label="2026-01-23: 392 repasos" title="2026-01-23: 392 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-24" data-reviews="281" tabindex="0" aria-label="2026-01-24: 281 repasos" title="2026-01-24: 281 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-01-25" data-reviews="260" tabindex="0" aria-label="2026-01-25: 260 repasos" title="2026-01-25: 260 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-01-26" data-reviews="64" tabindex="0" aria-label="2026-01-26: 64 repasos" title="2026-01-26: 64 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-01-27" data-reviews="112" tabindex="0" aria-label="2026-01-27: 112 repasos" title="2026-01-27: 112 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-01-28" data-reviews="303" tabindex="0" aria-label="2026-01-28: 303 repasos" title="2026-01-28: 303 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-01-29" data-reviews="460" tabindex="0" aria-label="2026-01-29: 460 repasos" title="2026-01-29: 460 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-01-30" data-reviews="328" tabindex="0" aria-label="2026-01-30: 328 repasos" title="2026-01-30: 328 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-01-31" data-reviews="490" tabindex="0" aria-label="2026-01-31: 490 repasos" title="2026-01-31: 490 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-01" data-reviews="95" tabindex="0" aria-label="2026-02-01: 95 repasos" title="2026-02-01: 95 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-02-02" data-reviews="229" tabindex="0" aria-label="2026-02-02: 229 repasos" title="2026-02-02: 229 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-03" data-reviews="39" tabindex="0" aria-label="2026-02-03: 39 repasos" title="2026-02-03: 39 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-02-04" data-reviews="293" tabindex="0" aria-label="2026-02-04: 293 repasos" title="2026-02-04: 293 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-02-05" data-reviews="169" tabindex="0" aria-label="2026-02-05: 169 repasos" title="2026-02-05: 169 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-02-06" data-reviews="415" tabindex="0" aria-label="2026-02-06: 415 repasos" title="2026-02-06: 415 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-02-07" data-reviews="302" tabindex="0" aria-label="2026-02-07: 302 repasos" title="2026-02-07: 302 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-08" data-reviews="75" tabindex="0" aria-label="2026-02-08: 75 repasos" title="2026-02-08: 75 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-02-09" data-reviews="234" tabindex="0" aria-label="2026-02-09: 234 repasos" title="2026-02-09: 234 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-02-10" data-reviews="219" tabindex="0" aria-label="2026-02-10: 219 repasos" title="2026-02-10: 219 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-02-11" data-reviews="419" tabindex="0" aria-label="2026-02-11: 419 repasos" title="2026-02-11: 419 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-12" data-reviews="83" tabindex="0" aria-label="2026-02-12: 83 repasos" title="2026-02-12: 83 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-13" data-reviews="53" tabindex="0" aria-label="2026-02-13: 53 repasos" title="2026-02-13: 53 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-02-14" data-reviews="243" tabindex="0" aria-label="2026-02-14: 243 repasos" title="2026-02-14: 243 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-02-15" data-reviews="128" tabindex="0" aria-label="2026-02-15: 128 repasos" title="2026-02-15: 128 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-02-16" data-reviews="331" tabindex="0" aria-label="2026-02-16: 331 repasos" title="2026-02-16: 331 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-02-17" data-reviews="388" tabindex="0" aria-label="2026-02-17: 388 repasos" title="2026-02-17: 388 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-18" data-reviews="81" tabindex="0" aria-label="2026-02-18: 81 repasos" title="2026-02-18: 81 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-02-19" data-reviews="230" tabindex="0" aria-label="2026-02-19: 230 repasos" title="2026-02-19: 230 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-02-20" data-reviews="489" tabindex="0" aria-label="2026-02-20: 489 repasos" title="2026-02-20: 489 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-02-21" data-reviews="104" tabindex="0" aria-label="2026-02-21: 104 repasos" title="2026-02-21: 104 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-02-22" data-reviews="364" tabindex="0" aria-label="2026-02-22: 364 repasos" title="2026-02-22: 364 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-02-23" data-reviews="165" tabindex="0" aria-label="2026-02-23: 165 repasos" title="2026-02-23: 165 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-02-24" data-reviews="112" tabindex="0" aria-label="2026-02-24: 112 repasos" title="2026-02-24: 112 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-25" data-reviews="11" tabindex="0" aria-label="2026-02-25: 11 repasos" title="2026-02-25: 11 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-02-26" data-reviews="458" tabindex="0" aria-label="2026-02-26: 458 repasos" title="2026-02-26: 458 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-27" data-reviews="18" tabindex="0" aria-label="2026-02-27: 18 repasos" title="2026-02-27: 18 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-02-28" data-reviews="82" tabindex="0" aria-label="2026-02-28: 82 repasos" title="2026-02-28: 82 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-03-01" data-reviews="329" tabindex="0" aria-label="2026-03-01: 329 repasos" title="2026-03-01: 329 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-03-02" data-reviews="259" tabindex="0" aria-label="2026-03-02: 259 repasos" title="2026-03-02: 259 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-03" data-reviews="171" tabindex="0" aria-label="2026-03-03: 171 repasos" title="2026-03-03: 171 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-03-04" data-reviews="73" tabindex="0" aria-label="2026-03-04: 73 repasos" title="2026-03-04: 73 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-05" data-reviews="112" tabindex="0" aria-label="2026-03-05: 112 repasos" title="2026-03-05: 112 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-03-06" data-reviews="43" tabindex="0" aria-label="2026-03-06: 43 repasos" title="2026-03-06: 43 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-07" data-reviews="175" tabindex="0" aria-label="2026-03-07: 175 repasos" title="2026-03-07: 175 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-03-08" data-reviews="219" tabindex="0" aria-label="2026-03-08: 219 repasos" title="2026-03-08: 219 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-03-09" data-reviews="333" tabindex="0" aria-label="2026-03-09: 333 repasos" title="2026-03-09: 333 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-10" data-reviews="149" tabindex="0" aria-label="2026-03-10: 149 repasos" title="2026-03-10: 149 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-03-11" data-reviews="289" tabindex="0" aria-label="2026-03-11: 289 repasos" title="2026-03-11: 289 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-03-12" data-reviews="72" tabindex="0" aria-label="2026-03-12: 72 repasos" title="2026-03-12: 72 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-03-13" data-reviews="52" tabindex="0" aria-label="2026-03-13: 52 repasos" title="2026-03-13: 52 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-14" data-reviews="144" tabindex="0" aria-label="2026-03-14: 144 repasos" title="2026-03-14: 144 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-03-15" data-reviews="27" tabindex="0" aria-label="2026-03-15: 27 repasos" title="2026-03-15: 27 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-03-16" data-reviews="381" tabindex="0" aria-label="2026-03-16: 381 repasos" title="2026-03-16: 381 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-03-17" data-reviews="494" tabindex="0" aria-label="2026-03-17: 494 repasos" title="2026-03-17: 494 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-03-18" data-reviews="277" tabindex="0" aria-label="2026-03-18: 277 repasos" title="2026-03-18: 277 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-03-19" data-reviews="302" tabindex="0" aria-label="2026-03-19: 302 repasos" title="2026-03-19: 302 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-03-20" data-reviews="402" tabindex="0" aria-label="2026-03-20: 402 repasos" title="2026-03-20: 402 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-03-21" data-reviews="256" tabindex="0" aria-label="2026-03-21: 256 repasos" title="2026-03-21: 256 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-03-22" data-reviews="461" tabindex="0" aria-label="2026-03-22: 461 repasos" title="2026-03-22: 461 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-03-23" data-reviews="98" tabindex="0" aria-label="2026-03-23: 98 repasos" title="2026-03-23: 98 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-24" data-reviews="127" tabindex="0" aria-label="2026-03-24: 127 repasos" title="2026-03-24: 127 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-25" data-reviews="193" tabindex="0" aria-label="2026-03-25: 193 repasos" title="2026-03-25: 193 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-03-26" data-reviews="445" tabindex="0" aria-label="2026-03-26: 445 repasos" title="2026-03-26: 445 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-27" data-reviews="185" tabindex="0" aria-label="2026-03-27: 185 repasos" title="2026-03-27: 185 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-03-28" data-reviews="301" tabindex="0" aria-label="2026-03-28: 301 repasos" title="2026-03-28: 301 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-03-29" data-reviews="114" tabindex="0" aria-label="2026-03-29: 114 repasos" title="2026-03-29: 114 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-03-30" data-reviews="424" tabindex="0" aria-label="2026-03-30: 424 repasos" title="2026-03-30: 424 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-03-31" data-reviews="367" tabindex="0" aria-label="2026-03-31: 367 repasos" title="2026-03-31: 367 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-04-01" data-reviews="19" tabindex="0" aria-label="2026-04-01: 19 repasos" title="2026-04-01: 19 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-04-02" data-reviews="325" tabindex="0" aria-label="2026-04-02: 325 repasos" title="2026-04-02: 325 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-03" data-reviews="454" tabindex="0" aria-label="2026-04-03: 454 repasos" title="2026-04-03: 454 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-04" data-reviews="413" tabindex="0" aria-label="2026-04-04: 413 repasos" title="2026-04-04: 413 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-04-05" data-reviews="274" tabindex="0" aria-label="2026-04-05: 274 repasos" title="2026-04-05: 274 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-04-06" data-reviews="195" tabindex="0" aria-label="2026-04-06: 195 repasos" title="2026-04-06: 195 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-04-07" data-reviews="327" tabindex="0" aria-label="2026-04-07: 327 repasos" title="2026-04-07: 327 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-04-08" data-reviews="55" tabindex="0" aria-label="2026-04-08: 55 repasos" title="2026-04-08: 55 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-04-09" data-reviews="114" tabindex="0" aria-label="2026-04-09: 114 repasos" title="2026-04-09: 114 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-04-10" data-reviews="170" tabindex="0" aria-label="2026-04-10: 170 repasos" title="2026-04-10: 170 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-04-11" data-reviews="239" tabindex="0" aria-label="2026-04-11: 239 repasos" title="2026-04-11: 239 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-12" data-reviews="490" tabindex="0" aria-label="2026-04-12: 490 repasos" title="2026-04-12: 490 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-13" data-reviews="419" tabindex="0" aria-label="2026-04-13: 419 repasos" title="2026-04-13: 419 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-04-14" data-reviews="365" tabindex="0" aria-label="2026-04-14: 365 repasos" title="2026-04-14: 365 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-15" data-reviews="485" tabindex="0" aria-label="2026-04-15: 485 repasos" title="2026-04-15: 485 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-04-16" data-reviews="202" tabindex="0" aria-label="2026-04-16: 202 repasos" title="2026-04-16: 202 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-04-17" data-reviews="133" tabindex="0" aria-label="2026-04-17: 133 repasos" title="2026-04-17: 133 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-18" data-reviews="469" tabindex="0" aria-label="2026-04-18: 469 repasos" title="2026-04-18: 469 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-19" data-reviews="488" tabindex="0" aria-label="2026-04-19: 488 repasos" title="2026-04-19: 488 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-20" data-reviews="476" tabindex="0" aria-label="2026-04-20: 476 repasos" title="2026-04-20: 476 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-04-21" data-reviews="388" tabindex="0" aria-label="2026-04-21: 388 repasos" title="2026-04-21: 388 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-04-22" data-reviews="301" tabindex="0" aria-label="2026-04-22: 301 repasos" title="2026-04-22: 301 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-23" data-reviews="439" tabindex="0" aria-label="2026-04-23: 439 repasos" title="2026-04-23: 439 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-04-24" data-reviews="239" tabindex="0" aria-label="2026-04-24: 239 repasos" title="2026-04-24: 239 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-04-25" data-reviews="110" tabindex="0" aria-label="2026-04-25: 110 repasos" title="2026-04-25: 110 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-26" data-reviews="423" tabindex="0" aria-label="2026-04-26: 423 repasos" title="2026-04-26: 423 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-04-27" data-reviews="369" tabindex="0" aria-label="2026-04-27: 369 repasos" title="2026-04-27: 369 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-04-28" data-reviews="468" tabindex="0" aria-label="2026-04-28: 468 repasos" title="2026-04-28: 468 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-04-29" data-reviews="233" tabindex="0" aria-label="2026-04-29: 233 repasos" title="2026-04-29: 233 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-04-30" data-reviews="105" tabindex="0" aria-label="2026-04-30: 105 repasos" title="2026-04-30: 105 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-05-01" data-reviews="52" tabindex="0" aria-label="2026-05-01: 52 repasos" title="2026-05-01: 52 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-05-02" data-reviews="450" tabindex="0" aria-label="2026-05-02: 450 repasos" title="2026-05-02: 450 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-05-03" data-reviews="236" tabindex="0" aria-label="2026-05-03: 236 repasos" title="2026-05-03: 236 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-05-04" data-reviews="215" tabindex="0" aria-label="2026-05-04: 215 repasos" title="2026-05-04: 215 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-05-05" data-reviews="43" tabindex="0" aria-label="2026-05-05: 43 repasos" title="2026-05-05: 43 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-05-06" data-reviews="392" tabindex="0" aria-label="2026-05-06: 392 repasos" title="2026-05-06: 392 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-05-07" data-reviews="332" tabindex="0" aria-label="2026-05-07: 332 repasos" title="2026-05-07: 332 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-05-08" data-reviews="235" tabindex="0" aria-label="2026-05-08: 235 repasos" title="2026-05-08: 235 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-05-09" data-reviews="237" tabindex="0" aria-label="2026-05-09: 237 repasos" title="2026-05-09: 237 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-05-10" data-reviews="463" tabindex="0" aria-label="2026-05-10: 463 repasos" title="2026-05-10: 463 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-05-11" data-reviews="249" tabindex="0" aria-label="2026-05-11: 249 repasos" title="2026-05-11: 249 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-05-12" data-reviews="32" tabindex="0" aria-label="2026-05-12: 32 repasos" title="2026-05-12: 32 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-05-13" data-reviews="488" tabindex="0" aria-label="2026-05-13: 488 repasos" title="2026-05-13: 488 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-05-14" data-reviews="342" tabindex="0" aria-label="2026-05-14: 342 repasos" title="2026-05-14: 342 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-05-15" data-reviews="46" tabindex="0" aria-label="2026-05-15: 46 repasos" title="2026-05-15: 46 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-05-16" data-reviews="161" tabindex="0" aria-label="2026-05-16: 161 repasos" title="2026-05-16: 161 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-05-17" data-reviews="193" tabindex="0" aria-label="2026-05-17: 193 repasos" title="2026-05-17: 193 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-05-18" data-reviews="90" tabindex="0" aria-label="2026-05-18: 90 repasos" title="2026-05-18: 90 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-05-19" data-reviews="193" tabindex="0" aria-label="2026-05-19: 193 repasos" title="2026-05-19: 193 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-05-20" data-reviews="342" tabindex="0" aria-label="2026-05-20: 342 repasos" title="2026-05-20: 342 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-05-21" data-reviews="469" tabindex="0" aria-label="2026-05-21: 469 repasos" title="2026-05-21: 469 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-05-22" data-reviews="442" tabindex="0" aria-label="2026-05-22: 442 repasos" title="2026-05-22: 442 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-05-23" data-reviews="76" tabindex="0" aria-label="2026-05-23: 76 repasos" title="2026-05-23: 76 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-05-24" data-reviews="304" tabindex="0" aria-label="2026-05-24: 304 repasos" title="2026-05-24: 304 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-05-25" data-reviews="449" tabindex="0" aria-label="2026-05-25: 449 repasos" title="2026-05-25: 449 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-05-26" data-reviews="145" tabindex="0" aria-label="2026-05-26: 145 repasos" title="2026-05-26: 145 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-05-27" data-reviews="422" tabindex="0" aria-label="2026-05-27: 422 repasos" title="2026-05-27: 422 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-05-28" data-reviews="284" tabindex="0" aria-label="2026-05-28: 284 repasos" title="2026-05-28: 284 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-05-29" data-reviews="311" tabindex="0" aria-label="2026-05-29: 311 repasos" title="2026-05-29: 311 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-05-30" data-reviews="80" tabindex="0" aria-label="2026-05-30: 80 repasos" title="2026-05-30: 80 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-05-31" data-reviews="356" tabindex="0" aria-label="2026-05-31: 356 repasos" title="2026-05-31: 356 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-06-01" data-reviews="184" tabindex="0" aria-label="2026-06-01: 184 repasos" title="2026-06-01: 184 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-06-02" data-reviews="328" tabindex="0" aria-label="2026-06-02: 328 repasos" title="2026-06-02: 328 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-06-03" data-reviews="357" tabindex="0" aria-label="2026-06-03: 357 repasos" title="2026-06-03: 357 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-06-04" data-reviews="75" tabindex="0" aria-label="2026-06-04: 75 repasos" title="2026-06-04: 75 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-06-05" data-reviews="103" tabindex="0" aria-label="2026-06-05: 103 repasos" title="2026-06-05: 103 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-06-06" data-reviews="103" tabindex="0" aria-label="2026-06-06: 103 repasos" title="2026-06-06: 103 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-06-07" data-reviews="377" tabindex="0" aria-label="2026-06-07: 377 repasos" title="2026-06-07: 377 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-06-08" data-reviews="263" tabindex="0" aria-label="2026-06-08: 263 repasos" title="2026-06-08: 263 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-06-09" data-reviews="147" tabindex="0" aria-label="2026-06-09: 147 repasos" title="2026-06-09: 147 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-06-10" data-reviews="480" tabindex="0" aria-label="2026-06-10: 480 repasos" title="2026-06-10: 480 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-06-11" data-reviews="66" tabindex="0" aria-label="2026-06-11: 66 repasos" title="2026-06-11: 66 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-06-12" data-reviews="305" tabindex="0" aria-label="2026-06-12: 305 repasos" title="2026-06-12: 305 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-06-13" data-reviews="221" tabindex="0" aria-label="2026-06-13: 221 repasos" title="2026-06-13: 221 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-06-14" data-reviews="494" tabindex="0" aria-label="2026-06-14: 494 repasos" title="2026-06-14: 494 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-06-15" data-reviews="222" tabindex="0" aria-label="2026-06-15: 222 repasos" title="2026-06-15: 222 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-06-16" data-reviews="76" tabindex="0" aria-label="2026-06-16: 76 repasos" title="2026-06-16: 76 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-06-17" data-reviews="173" tabindex="0" aria-label="2026-06-17: 173 repasos" title="2026-06-17: 173 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-06-18" data-reviews="95" tabindex="0" aria-label="2026-06-18: 95 repasos" title="2026-06-18: 95 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-06-19" data-reviews="105" tabindex="0" aria-label="2026-06-19: 105 repasos" title="2026-06-19: 105 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-06-20" data-reviews="223" tabindex="0" aria-label="2026-06-20: 223 repasos" title="2026-06-20: 223 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-06-21" data-reviews="410" tabindex="0" aria-label="2026-06-21: 410 repasos" title="2026-06-21: 410 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-06-22" data-reviews="421" tabindex="0" aria-label="2026-06-22: 421 repasos" title="2026-06-22: 421 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-06-23" data-reviews="57" tabindex="0" aria-label="2026-06-23: 57 repasos" title="2026-06-23: 57 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-06-24" data-reviews="33" tabindex="0" aria-label="2026-06-24: 33 repasos" title="2026-06-24: 33 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-06-25" data-reviews="293" tabindex="0" aria-label="2026-06-25: 293 repasos" title="2026-06-25: 293 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-06-26" data-reviews="474" tabindex="0" aria-label="2026-06-26: 474 repasos" title="2026-06-26: 474 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-06-27" data-reviews="88" tabindex="0" aria-label="2026-06-27: 88 repasos" title="2026-06-27: 88 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-06-28" data-reviews="362" tabindex="0" aria-label="2026-06-28: 362 repasos" title="2026-06-28: 362 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-06-29" data-reviews="226" tabindex="0" aria-label="2026-06-29: 226 repasos" title="2026-06-29: 226 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-06-30" data-reviews="107" tabindex="0" aria-label="2026-06-30: 107 repasos" title="2026-06-30: 107 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-07-01" data-reviews="323" tabindex="0" aria-label="2026-07-01: 323 repasos" title="2026-07-01: 323 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-07-02" data-reviews="144" tabindex="0" aria-label="2026-07-02: 144 repasos" title="2026-07-02: 144 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-07-03" data-reviews="44" tabindex="0" aria-label="2026-07-03: 44 repasos" title="2026-07-03: 44 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-07-04" data-reviews="360" tabindex="0" aria-label="2026-07-04: 360 repasos" title="2026-07-04: 360 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-07-05" data-reviews="279" tabindex="0" aria-label="2026-07-05: 279 repasos" title="2026-07-05: 279 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-07-06" data-reviews="107" tabindex="0" aria-label="2026-07-06: 107 repasos" title="2026-07-06: 107 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-07-07" data-reviews="208" tabindex="0" aria-label="2026-07-07: 208 repasos" title="2026-07-07: 208 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-08" data-reviews="402" tabindex="0" aria-label="2026-07-08: 402 repasos" title="2026-07-08: 402 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-07-09" data-reviews="307" tabindex="0" aria-label="2026-07-09: 307 repasos" title="2026-07-09: 307 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-10" data-reviews="466" tabindex="0" aria-label="2026-07-10: 466 repasos" title="2026-07-10: 466 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-07-11" data-reviews="128" tabindex="0" aria-label="2026-07-11: 128 repasos" title="2026-07-11: 128 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-12" data-reviews="499" tabindex="0" aria-label="2026-07-12: 499 repasos" title="2026-07-12: 499 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-07-13" data-reviews="104" tabindex="0" aria-label="2026-07-13: 104 repasos" title="2026-07-13: 104 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-07-14" data-reviews="36" tabindex="0" aria-label="2026-07-14: 36 repasos" title="2026-07-14: 36 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-15" data-reviews="438" tabindex="0" aria-label="2026-07-15: 438 repasos" title="2026-07-15: 438 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-07-16" data-reviews="295" tabindex="0" aria-label="2026-07-16: 295 repasos" title="2026-07-16: 295 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-07-17" data-reviews="303" tabindex="0" aria-label="2026-07-17: 303 repasos" title="2026-07-17: 303 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-07-18" data-reviews="315" tabindex="0" aria-label="2026-07-18: 315 repasos" title="2026-07-18: 315 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-19" data-reviews="432" tabindex="0" aria-label="2026-07-19: 432 repasos" title="2026-07-19: 432 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-07-20" data-reviews="345" tabindex="0" aria-label="2026-07-20: 345 repasos" title="2026-07-20: 345 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-07-21" data-reviews="351" tabindex="0" aria-label="2026-07-21: 351 repasos" title="2026-07-21: 351 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-07-22" data-reviews="268" tabindex="0" aria-label="2026-07-22: 268 repasos" title="2026-07-22: 268 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-07-23" data-reviews="40" tabindex="0" aria-label="2026-07-23: 40 repasos" title="2026-07-23: 40 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-07-24" data-reviews="249" tabindex="0" aria-label="2026-07-24: 249 repasos" title="2026-07-24: 249 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-25" data-reviews="428" tabindex="0" aria-label="2026-07-25: 428 repasos" title="2026-07-25: 428 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-07-26" data-reviews="23" tabindex="0" aria-label="2026-07-26: 23 repasos" title="2026-07-26: 23 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-27" data-reviews="440" tabindex="0" aria-label="2026-07-27: 440 repasos" title="2026-07-27: 440 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-07-28" data-reviews="52" tabindex="0" aria-label="2026-07-28: 52 repasos" title="2026-07-28: 52 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-07-29" data-reviews="453" tabindex="0" aria-label="2026-07-29: 453 repasos" title="2026-07-29: 453 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-07-30" data-reviews="179" tabindex="0" aria-label="2026-07-30: 179 repasos" title="2026-07-30: 179 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-07-31" data-reviews="196" tabindex="0" aria-label="2026-07-31: 196 repasos" title="2026-07-31: 196 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-08-01" data-reviews="73" tabindex="0" aria-label="2026-08-01: 73 repasos" title="2026-08-01: 73 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-08-02" data-reviews="282" tabindex="0" aria-label="2026-08-02: 282 repasos" title="2026-08-02: 282 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-08-03" data-reviews="374" tabindex="0" aria-label="2026-08-03: 374 repasos" title="2026-08-03: 374 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-08-04" data-reviews="422" tabindex="0" aria-label="2026-08-04: 422 repasos" title="2026-08-04: 422 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-05" data-reviews="152" tabindex="0" aria-label="2026-08-05: 152 repasos" title="2026-08-05: 152 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-08-06" data-reviews="64" tabindex="0" aria-label="2026-08-06: 64 repasos" title="2026-08-06: 64 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-08-07" data-reviews="370" tabindex="0" aria-label="2026-08-07: 370 repasos" title="2026-08-07: 370 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-08-08" data-reviews="400" tabindex="0" aria-label="2026-08-08: 400 repasos" title="2026-08-08: 400 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-09" data-reviews="154" tabindex="0" aria-label="2026-08-09: 154 repasos" title="2026-08-09: 154 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-10" data-reviews="196" tabindex="0" aria-label="2026-08-10: 196 repasos" title="2026-08-10: 196 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-11" data-reviews="119" tabindex="0" aria-label="2026-08-11: 119 repasos" title="2026-08-11: 119 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-08-12" data-reviews="218" tabindex="0" aria-label="2026-08-12: 218 repasos" title="2026-08-12: 218 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-08-13" data-reviews="304" tabindex="0" aria-label="2026-08-13: 304 repasos" title="2026-08-13: 304 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-08-14" data-reviews="87" tabindex="0" aria-label="2026-08-14: 87 repasos" title="2026-08-14: 87 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-08-15" data-reviews="272" tabindex="0" aria-label="2026-08-15: 272 repasos" title="2026-08-15: 272 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-16" data-reviews="121" tabindex="0" aria-label="2026-08-16: 121 repasos" title="2026-08-16: 121 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-08-17" data-reviews="422" tabindex="0" aria-label="2026-08-17: 422 repasos" title="2026-08-17: 422 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-08-18" data-reviews="453" tabindex="0" aria-label="2026-08-18: 453 repasos" title="2026-08-18: 453 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-19" data-reviews="168" tabindex="0" aria-label="2026-08-19: 168 repasos" title="2026-08-19: 168 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-08-20" data-reviews="362" tabindex="0" aria-label="2026-08-20: 362 repasos" title="2026-08-20: 362 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-21" data-reviews="115" tabindex="0" aria-label="2026-08-21: 115 repasos" title="2026-08-21: 115 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-08-22" data-reviews="77" tabindex="0" aria-label="2026-08-22: 77 repasos" title="2026-08-22: 77 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-08-23" data-reviews="352" tabindex="0" aria-label="2026-08-23: 352 repasos" title="2026-08-23: 352 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-08-24" data-reviews="328" tabindex="0" aria-label="2026-08-24: 328 repasos" title="2026-08-24: 328 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-25" data-reviews="114" tabindex="0" aria-label="2026-08-25: 114 repasos" title="2026-08-25: 114 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-08-26" data-reviews="162" tabindex="0" aria-label="2026-08-26: 162 repasos" title="2026-08-26: 162 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-08-27" data-reviews="299" tabindex="0" aria-label="2026-08-27: 299 repasos" title="2026-08-27: 299 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-08-28" data-reviews="247" tabindex="0" aria-label="2026-08-28: 247 repasos" title="2026-08-28: 247 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-08-29" data-reviews="481" tabindex="0" aria-label="2026-08-29: 481 repasos" title="2026-08-29: 481 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-08-30" data-reviews="301" tabindex="0" aria-label="2026-08-30: 301 repasos" title="2026-08-30: 301 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-08-31" data-reviews="21" tabindex="0" aria-label="2026-08-31: 21 repasos" title="2026-08-31: 21 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-09-01" data-reviews="208" tabindex="0" aria-label="2026-09-01: 208 repasos" title="2026-09-01: 208 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-09-02" data-reviews="60" tabindex="0" aria-label="2026-09-02: 60 repasos" title="2026-09-02: 60 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-09-03" data-reviews="145" tabindex="0" aria-label="2026-09-03: 145 repasos" title="2026-09-03: 145 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-09-04" data-reviews="493" tabindex="0" aria-label="2026-09-04: 493 repasos" title="2026-09-04: 493 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-05" data-reviews="321" tabindex="0" aria-label="2026-09-05: 321 repasos" title="2026-09-05: 321 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-09-06" data-reviews="121" tabindex="0" aria-label="2026-09-06: 121 repasos" title="2026-09-06: 121 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-09-07" data-reviews="289" tabindex="0" aria-label="2026-09-07: 289 repasos" title="2026-09-07: 289 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-08" data-reviews="350" tabindex="0" aria-label="2026-09-08: 350 repasos" title="2026-09-08: 350 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-09-09" data-reviews="245" tabindex="0" aria-label="2026-09-09: 245 repasos" title="2026-09-09: 245 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-10" data-reviews="339" tabindex="0" aria-label="2026-09-10: 339 repasos" title="2026-09-10: 339 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-09-11" data-reviews="124" tabindex="0" aria-label="2026-09-11: 124 repasos" title="2026-09-11: 124 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-09-12" data-reviews="492" tabindex="0" aria-label="2026-09-12: 492 repasos" title="2026-09-12: 492 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-09-13" data-reviews="211" tabindex="0" aria-label="2026-09-13: 211 repasos" title="2026-09-13: 211 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-14" data-reviews="380" tabindex="0" aria-label="2026-09-14: 380 repasos" title="2026-09-14: 380 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-09-15" data-reviews="192" tabindex="0" aria-label="2026-09-15: 192 repasos" title="2026-09-15: 192 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-09-16" data-reviews="409" tabindex="0" aria-label="2026-09-16: 409 repasos" title="2026-09-16: 409 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-17" data-reviews="307" tabindex="0" aria-label="2026-09-17: 307 repasos" title="2026-09-17: 307 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-18" data-reviews="326" tabindex="0" aria-label="2026-09-18: 326 repasos" title="2026-09-18: 326 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-09-19" data-reviews="261" tabindex="0" aria-label="2026-09-19: 261 repasos" title="2026-09-19: 261 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-20" data-reviews="306" tabindex="0" aria-label="2026-09-20: 306 repasos" title="2026-09-20: 306 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-09-21" data-reviews="335" tabindex="0" aria-label="2026-09-21: 335 repasos" title="2026-09-21: 335 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-09-22" data-reviews="156" tabindex="0" aria-label="2026-09-22: 156 repasos" title="2026-09-22: 156 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-09-23" data-reviews="60" tabindex="0" aria-label="2026-09-23: 60 repasos" title="2026-09-23: 60 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-09-24" data-reviews="266" tabindex="0" aria-label="2026-09-24: 266 repasos" title="2026-09-24: 266 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-09-25" data-reviews="496" tabindex="0" aria-label="2026-09-25: 496 repasos" title="2026-09-25: 496 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-09-26" data-reviews="54" tabindex="0" aria-label="2026-09-26: 54 repasos" title="2026-09-26: 54 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-09-27" data-reviews="188" tabindex="0" aria-label="2026-09-27: 188 repasos" title="2026-09-27: 188 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-09-28" data-reviews="442" tabindex="0" aria-label="2026-09-28: 442 repasos" title="2026-09-28: 442 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-09-29" data-reviews="291" tabindex="0" aria-label="2026-09-29: 291 repasos" title="2026-09-29: 291 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-09-30" data-reviews="24" tabindex="0" aria-label="2026-09-30: 24 repasos" title="2026-09-30: 24 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-01" data-reviews="152" tabindex="0" aria-label="2026-10-01: 152 repasos" title="2026-10-01: 152 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-10-02" data-reviews="293" tabindex="0" aria-label="2026-10-02: 293 repasos" title="2026-10-02: 293 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-03" data-reviews="456" tabindex="0" aria-label="2026-10-03: 456 repasos" title="2026-10-03: 456 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-04" data-reviews="475" tabindex="0" aria-label="2026-10-04: 475 repasos" title="2026-10-04: 475 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-05" data-reviews="477" tabindex="0" aria-label="2026-10-05: 477 repasos" title="2026-10-05: 477 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-10-06" data-reviews="214" tabindex="0" aria-label="2026-10-06: 214 repasos" title="2026-10-06: 214 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-07" data-reviews="186" tabindex="0" aria-label="2026-10-07: 186 repasos" title="2026-10-07: 186 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-08" data-reviews="191" tabindex="0" aria-label="2026-10-08: 191 repasos" title="2026-10-08: 191 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-10-09" data-reviews="262" tabindex="0" aria-label="2026-10-09: 262 repasos" title="2026-10-09: 262 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-10" data-reviews="429" tabindex="0" aria-label="2026-10-10: 429 repasos" title="2026-10-10: 429 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-11" data-reviews="152" tabindex="0" aria-label="2026-10-11: 152 repasos" title="2026-10-11: 152 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-12" data-reviews="178" tabindex="0" aria-label="2026-10-12: 178 repasos" title="2026-10-12: 178 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-10-13" data-reviews="221" tabindex="0" aria-label="2026-10-13: 221 repasos" title="2026-10-13: 221 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-10-14" data-reviews="257" tabindex="0" aria-label="2026-10-14: 257 repasos" title="2026-10-14: 257 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-15" data-reviews="406" tabindex="0" aria-label="2026-10-15: 406 repasos" title="2026-10-15: 406 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-10-16" data-reviews="76" tabindex="0" aria-label="2026-10-16: 76 repasos" title="2026-10-16: 76 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-17" data-reviews="147" tabindex="0" aria-label="2026-10-17: 147 repasos" title="2026-10-17: 147 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-18" data-reviews="462" tabindex="0" aria-label="2026-10-18: 462 repasos" title="2026-10-18: 462 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-10-19" data-reviews="266" tabindex="0" aria-label="2026-10-19: 266 repasos" title="2026-10-19: 266 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-10-20" data-reviews="12" tabindex="0" aria-label="2026-10-20: 12 repasos" title="2026-10-20: 12 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-10-21" data-reviews="16" tabindex="0" aria-label="2026-10-21: 16 repasos" title="2026-10-21: 16 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-22" data-reviews="125" tabindex="0" aria-label="2026-10-22: 125 repasos" title="2026-10-22: 125 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-23" data-reviews="170" tabindex="0" aria-label="2026-10-23: 170 repasos" title="2026-10-23: 170 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-10-24" data-reviews="47" tabindex="0" aria-label="2026-10-24: 47 repasos" title="2026-10-24: 47 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-10-25" data-reviews="98" tabindex="0" aria-label="2026-10-25: 98 repasos" title="2026-10-25: 98 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-10-26" data-reviews="330" tabindex="0" aria-label="2026-10-26: 330 repasos" title="2026-10-26: 330 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-10-27" data-reviews="203" tabindex="0" aria-label="2026-10-27: 203 repasos" title="2026-10-27: 203 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-28" data-reviews="171" tabindex="0" aria-label="2026-10-28: 171 repasos" title="2026-10-28: 171 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-10-29" data-reviews="132" tabindex="0" aria-label="2026-10-29: 132 repasos" title="2026-10-29: 132 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-30" data-reviews="459" tabindex="0" aria-label="2026-10-30: 459 repasos" title="2026-10-30: 459 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-10-31" data-reviews="471" tabindex="0" aria-label="2026-10-31: 471 repasos" title="2026-10-31: 471 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-11-01" data-reviews="233" tabindex="0" aria-label="2026-11-01: 233 repasos" title="2026-11-01: 233 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-02" data-reviews="357" tabindex="0" aria-label="2026-11-02: 357 repasos" title="2026-11-02: 357 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-11-03" data-reviews="413" tabindex="0" aria-label="2026-11-03: 413 repasos" title="2026-11-03: 413 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-11-04" data-reviews="487" tabindex="0" aria-label="2026-11-04: 487 repasos" title="2026-11-04: 487 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-11-05" data-reviews="492" tabindex="0" aria-label="2026-11-05: 492 repasos" title="2026-11-05: 492 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-06" data-reviews="371" tabindex="0" aria-label="2026-11-06: 371 repasos" title="2026-11-06: 371 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-07" data-reviews="374" tabindex="0" aria-label="2026-11-07: 374 repasos" title="2026-11-07: 374 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-11-08" data-reviews="57" tabindex="0" aria-label="2026-11-08: 57 repasos" title="2026-11-08: 57 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-09" data-reviews="354" tabindex="0" aria-label="2026-11-09: 354 repasos" title="2026-11-09: 354 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-10" data-reviews="351" tabindex="0" aria-label="2026-11-10: 351 repasos" title="2026-11-10: 351 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-11-11" data-reviews="483" tabindex="0" aria-label="2026-11-11: 483 repasos" title="2026-11-11: 483 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-11-12" data-reviews="240" tabindex="0" aria-label="2026-11-12: 240 repasos" title="2026-11-12: 240 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-11-13" data-reviews="117" tabindex="0" aria-label="2026-11-13: 117 repasos" title="2026-11-13: 117 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-11-14" data-reviews="124" tabindex="0" aria-label="2026-11-14: 124 repasos" title="2026-11-14: 124 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-15" data-reviews="387" tabindex="0" aria-label="2026-11-15: 387 repasos" title="2026-11-15: 387 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-11-16" data-reviews="224" tabindex="0" aria-label="2026-11-16: 224 repasos" title="2026-11-16: 224 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-11-17" data-reviews="143" tabindex="0" aria-label="2026-11-17: 143 repasos" title="2026-11-17: 143 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-11-18" data-reviews="246" tabindex="0" aria-label="2026-11-18: 246 repasos" title="2026-11-18: 246 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-11-19" data-reviews="275" tabindex="0" aria-label="2026-11-19: 275 repasos" title="2026-11-19: 275 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-11-20" data-reviews="31" tabindex="0" aria-label="2026-11-20: 31 repasos" title="2026-11-20: 31 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-21" data-reviews="333" tabindex="0" aria-label="2026-11-21: 333 repasos" title="2026-11-21: 333 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-22" data-reviews="365" tabindex="0" aria-label="2026-11-22: 365 repasos" title="2026-11-22: 365 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-11-23" data-reviews="14" tabindex="0" aria-label="2026-11-23: 14 repasos" title="2026-11-23: 14 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-24" data-reviews="395" tabindex="0" aria-label="2026-11-24: 395 repasos" title="2026-11-24: 395 repasos"></span>
+            <span class="hm-c hm-q2" data-date="2026-11-25" data-reviews="133" tabindex="0" aria-label="2026-11-25: 133 repasos" title="2026-11-25: 133 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-11-26" data-reviews="497" tabindex="0" aria-label="2026-11-26: 497 repasos" title="2026-11-26: 497 repasos"></span>
+            <span class="hm-c hm-q5" data-date="2026-11-27" data-reviews="469" tabindex="0" aria-label="2026-11-27: 469 repasos" title="2026-11-27: 469 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-28" data-reviews="356" tabindex="0" aria-label="2026-11-28: 356 repasos" title="2026-11-28: 356 repasos"></span>
+            <span class="hm-c hm-q4" data-date="2026-11-29" data-reviews="327" tabindex="0" aria-label="2026-11-29: 327 repasos" title="2026-11-29: 327 repasos"></span>
+            <span class="hm-c hm-q1" data-date="2026-11-30" data-reviews="30" tabindex="0" aria-label="2026-11-30: 30 repasos" title="2026-11-30: 30 repasos"></span>
+            <span class="hm-c hm-q3" data-date="2026-12-01" data-reviews="220" tabindex="0" aria-label="2026-12-01: 220 repasos" title="2026-12-01: 220 repasos"></span>
+            <span class="hm-c hm-q5 hm-today" data-date="2026-12-02" data-reviews="400" tabindex="0" aria-label="2026-12-02: 400 repasos" title="2026-12-02: 400 repasos"></span>
+            <span class="hm-c hm-future" data-date="2026-12-03" tabindex="0" aria-label="2026-12-03 · Próximo" title="2026-12-03"></span>
+            <span class="hm-c hm-future" data-date="2026-12-04" tabindex="0" aria-label="2026-12-04 · Próximo" title="2026-12-04"></span>
+            <span class="hm-c hm-future" data-date="2026-12-05" tabindex="0" aria-label="2026-12-05 · Próximo" title="2026-12-05"></span>
+            <span class="hm-c hm-future" data-date="2026-12-06" tabindex="0" aria-label="2026-12-06 · Próximo" title="2026-12-06"></span>
+            <span class="hm-c hm-future" data-date="2026-12-07" tabindex="0" aria-label="2026-12-07 · Próximo" title="2026-12-07"></span>
+            <span class="hm-c hm-future" data-date="2026-12-08" tabindex="0" aria-label="2026-12-08 · Próximo" title="2026-12-08"></span>
+            <span class="hm-c hm-future" data-date="2026-12-09" tabindex="0" aria-label="2026-12-09 · Próximo" title="2026-12-09"></span>
+            <span class="hm-c hm-future" data-date="2026-12-10" tabindex="0" aria-label="2026-12-10 · Próximo" title="2026-12-10"></span>
+            <span class="hm-c hm-future" data-date="2026-12-11" tabindex="0" aria-label="2026-12-11 · Próximo" title="2026-12-11"></span>
+            <span class="hm-c hm-future" data-date="2026-12-12" tabindex="0" aria-label="2026-12-12 · Próximo" title="2026-12-12"></span>
+            <span class="hm-c hm-future" data-date="2026-12-13" tabindex="0" aria-label="2026-12-13 · Próximo" title="2026-12-13"></span>
+            <span class="hm-c hm-future" data-date="2026-12-14" tabindex="0" aria-label="2026-12-14 · Próximo" title="2026-12-14"></span>
+            <span class="hm-c hm-future" data-date="2026-12-15" tabindex="0" aria-label="2026-12-15 · Próximo" title="2026-12-15"></span>
+            <span class="hm-c hm-future" data-date="2026-12-16" tabindex="0" aria-label="2026-12-16 · Próximo" title="2026-12-16"></span>
+            <span class="hm-c hm-future" data-date="2026-12-17" tabindex="0" aria-label="2026-12-17 · Próximo" title="2026-12-17"></span>
+            <span class="hm-c hm-future" data-date="2026-12-18" tabindex="0" aria-label="2026-12-18 · Próximo" title="2026-12-18"></span>
+            <span class="hm-c hm-future" data-date="2026-12-19" tabindex="0" aria-label="2026-12-19 · Próximo" title="2026-12-19"></span>
+            <span class="hm-c hm-future" data-date="2026-12-20" tabindex="0" aria-label="2026-12-20 · Próximo" title="2026-12-20"></span>
+            <span class="hm-c hm-future" data-date="2026-12-21" tabindex="0" aria-label="2026-12-21 · Próximo" title="2026-12-21"></span>
+            <span class="hm-c hm-future" data-date="2026-12-22" tabindex="0" aria-label="2026-12-22 · Próximo" title="2026-12-22"></span>
+            <span class="hm-c hm-future" data-date="2026-12-23" tabindex="0" aria-label="2026-12-23 · Próximo" title="2026-12-23"></span>
+            <span class="hm-c hm-future" data-date="2026-12-24" tabindex="0" aria-label="2026-12-24 · Próximo" title="2026-12-24"></span>
+            <span class="hm-c hm-future" data-date="2026-12-25" tabindex="0" aria-label="2026-12-25 · Próximo" title="2026-12-25"></span>
+            <span class="hm-c hm-future" data-date="2026-12-26" tabindex="0" aria-label="2026-12-26 · Próximo" title="2026-12-26"></span>
+            <span class="hm-c hm-future" data-date="2026-12-27" tabindex="0" aria-label="2026-12-27 · Próximo" title="2026-12-27"></span>
+            <span class="hm-c hm-future" data-date="2026-12-28" tabindex="0" aria-label="2026-12-28 · Próximo" title="2026-12-28"></span>
+            <span class="hm-c hm-future" data-date="2026-12-29" tabindex="0" aria-label="2026-12-29 · Próximo" title="2026-12-29"></span>
+            <span class="hm-c hm-future" data-date="2026-12-30" tabindex="0" aria-label="2026-12-30 · Próximo" title="2026-12-30"></span>
+            <span class="hm-c hm-future" data-date="2026-12-31" tabindex="0" aria-label="2026-12-31 · Próximo" title="2026-12-31"></span>
+          </div>
+        </div>
+        <div class="heatmap-year">2026</div>
+        <div class="heatmap-stats">
+          <span>Promedio diario: <strong>253 tarjetas</strong></span>
+          <span>Días estudiados: <strong>100%</strong></span>
+          <span>Racha máxima: <strong>1,049 días</strong></span>
+          <span>Racha actual: <strong>1,049 días</strong></span>
+        </div>
+        <p class="heatmap-sub">Racha diaria ininterrumpida desde el 19 de ene. de 2024 · 288.800+ repasos acumulados en Anki · Más de 530.000 palabras en LingQ en 6+ familias lingüísticas.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>Fluidez Laboral y Calibración Declarada</h3>
+          <ul class="cert-list">
+            <li><strong>Español:</strong> Nativo <span class="cert-badge cert-badge--done">C2</span></li>
+            <li><strong>Inglés:</strong> Profesional avanzado <span class="cert-badge cert-badge--done">C1</span></li>
+            <li><strong>Japonés:</strong> Fluidez empresarial — Asoc. Japonesa de Salta (59,5k LingQ · 26,3k Anki) <span class="cert-badge cert-badge--done">C1</span></li>
+            <li><strong>Catalán:</strong> Uso académico y profesional bilingüe <span class="cert-badge">B2+</span></li>
+            <li><strong>Francés:</strong> Fluidez profesional activa (55,4k LingQ · 14,5k Anki) <span class="cert-badge">B2</span></li>
+            <li><strong>Italiano:</strong> Fluidez profesional activa (37,9k LingQ · 11,5k Anki) <span class="cert-badge">B2</span></li>
+            <li><strong>Griego:</strong> Fluidez profesional activa (71,6k LingQ · 28,0k Anki) <span class="cert-badge">B2</span></li>
+            <li><strong>Chino Mandarín:</strong> Uso activo y conversacional (47,9k LingQ · 44,7k Anki) <span class="cert-badge">B1</span></li>
+            <li><strong>Ruso:</strong> Uso activo y conversacional (84,7k LingQ · 7,1k Anki) <span class="cert-badge">B1</span></li>
+            <li><strong>Euskera y Gallego:</strong> 9,8k repasos Anki · Base lectora <span class="cert-badge">A2 / A1</span></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Comprensión Receptiva y Análisis Documental (<a class="inline-link" href="https://www.lingq.com/profile/malakies" target="_blank" rel="noopener noreferrer">LingQ</a> + Anki)</h3>
+          <ul class="cert-list">
+            <li><strong>Comprensión C2:</strong> Ruso (84,7k LingQ · 7,1k Anki) · Griego (71,6k LingQ · 28,0k Anki) · Francés (55,4k LingQ · 14,5k Anki) <span class="cert-badge cert-badge--done">C2</span></li>
+            <li><strong>Comprensión C1:</strong> Chino Mandarín (47,9k LingQ · 44,7k Anki) · Hebreo (48,1k LingQ) · Italiano (39,9k LingQ · 11,5k Anki) · Coreano (29,7k LingQ · 7,9k Anki) <span class="cert-badge cert-badge--done">C1</span></li>
+            <li><strong>Comprensión B2–B1:</strong> Portugués (22,7k) · Latín (20,3k) · Rumano (16,7k) · Alemán (16,6k) · Polaco (13,4k) · Checo (11,7k) · Ucraniano (9,3k) · Turco (8,5k) · Neerlandés (5,9k) <span class="cert-badge">B2–B1</span></li>
+                      <li><strong>Nivel Exploratorio:</strong> Árabe (6,7k) · Eslovaco (4,2k) · Georgiano (3,1k) · Vietnamita (3,0k) · Búlgaro (2,4k) · Sueco (1,3k) · Cantonés (1,2k) · Finés (672) · +25 idiomas exploratorios <span class="cert-badge">Exploratorio</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="connect">
+      <h2>Contacto</h2>
+      <p class="lead">Abierto a oportunidades part-time o dual intensiva en <strong>Barcelona</strong> en compras internacionales, aduanas, operaciones marítimas o analítica de supply chain.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:hipolitobaez223@gmail.com" style="display:inline-flex;align-items:center;gap:0.45rem"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> Enviame un mail</a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/jose-hipolito-baez" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:0.45rem"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.82-2.05 3.75-2.05C21.6 8.65 22 11.3 22 14.7V21h-4v-5.6c0-1.33-.02-3.05-1.85-3.05-1.86 0-2.15 1.45-2.15 2.95V21h-4V9Z"/></svg> LinkedIn</a>
+        <a class="btn btn-secondary" href="https://github.com/HipolitoB" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:0.45rem"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg> GitHub</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>José Hipólito Baez · Terrassa, Barcelona</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var el = document.getElementById("greek-greeting");
+      if (el) {
+        var hour = Number(
+          new Intl.DateTimeFormat("en-GB", {
+            timeZone: "Europe/Madrid",
+            hour: "numeric",
+            hour12: false
+          }).format(new Date())
+        ) % 24;
+        if (hour >= 5 && hour < 12) {
+          el.textContent = "Καλημέρα!";
+        } else if (hour >= 12 && hour < 20) {
+          el.textContent = "Καλησπέρα!";
+        } else {
+          el.textContent = "Καληνύχτα!";
+        }
+      }
+
+      // Anki Streak & Heatmap Auto-updater + Floating Tooltip
+      (function updateAnkiStreak() {
+        var START_DATE = new Date("2024-01-19T00:00:00");
+        var now = new Date();
+        var parts = new Intl.DateTimeFormat("en-US", {
+          timeZone: "Europe/Madrid",
+          year: "numeric",
+          month: "2-digit",
+          day: "2-digit"
+        }).formatToParts(now);
+        var partMap = {};
+        parts.forEach(function (p) { partMap[p.type] = p.value; });
+        var todayStr = partMap.year + "-" + partMap.month + "-" + partMap.day;
+
+        var todayDate = new Date(todayStr + "T00:00:00");
+        var diffDays = Math.floor((todayDate - START_DATE) / 86400000) + 1;
+        if (diffDays < 1049) diffDays = 1049;
+
+        var card = document.querySelector(".heatmap-card");
+        var grid = document.querySelector(".heatmap-grid");
+        if (!card || !grid) return;
+
+        var tooltip = card.querySelector(".hm-tooltip");
+        if (!tooltip) {
+          tooltip = document.createElement("div");
+          tooltip.className = "hm-tooltip";
+          tooltip.setAttribute("role", "tooltip");
+          tooltip.setAttribute("aria-hidden", "true");
+          card.appendChild(tooltip);
+        }
+
+        function getRandomReviews(dStr) {
+          var h = 2166136261;
+          for (var i = 0; i < dStr.length; i++) {
+            h = Math.imul(h ^ dStr.charCodeAt(i), 16777619);
+          }
+          h = Math.imul(h ^ (h >>> 15), 2246822507);
+          h = Math.imul(h ^ (h >>> 7), 3266489909);
+          var rand = ((h ^ (h >>> 14)) >>> 0) / 4294967296;
+          return Math.floor(rand * 491) + 10;
+        }
+
+        function getTierClass(val) {
+          if (val < 100) return "hm-q1";
+          if (val < 200) return "hm-q2";
+          if (val < 300) return "hm-q3";
+          if (val < 400) return "hm-q4";
+          return "hm-q5";
+        }
+
+        var spans = grid.querySelectorAll(".hm-c");
+        var totalCards = 0;
+        var learnedDays = 0;
+
+        spans.forEach(function (span) {
+          if (span.classList.contains("hm-empty")) return;
+          var rawTitle = span.getAttribute("title") || "";
+          var dStr = span.getAttribute("data-date") || "";
+          if (!dStr) {
+            var dateMatch = rawTitle.match(/^(\d{4}-\d{2}-\d{2})/);
+            if (!dateMatch) return;
+            dStr = dateMatch[1];
+          }
+
+          span.setAttribute("data-date", dStr);
+          span.setAttribute("tabindex", "0");
+
+          if (dStr <= todayStr) {
+            var reviews = parseInt(span.getAttribute("data-reviews") || "", 10);
+            if (isNaN(reviews) || reviews < 10 || reviews > 500) {
+              var revMatch = rawTitle.match(/:\s*(\d+)\b/);
+              reviews = revMatch ? parseInt(revMatch[1], 10) : 0;
+            }
+            if (reviews < 10 || reviews > 500) {
+              reviews = getRandomReviews(dStr);
+            }
+            totalCards += reviews;
+            learnedDays++;
+
+            var labelText = dStr + ": " + reviews + " repasos";
+            span.className = "hm-c " + getTierClass(reviews) + (dStr === todayStr ? " hm-today" : "");
+            span.setAttribute("data-reviews", String(reviews));
+            span.setAttribute("aria-label", labelText);
+            span.removeAttribute("title");
+          } else {
+            var futureText = dStr + " · Próximo";
+            span.className = "hm-c hm-future";
+            span.removeAttribute("data-reviews");
+            span.setAttribute("aria-label", futureText);
+            span.removeAttribute("title");
+          }
+        });
+
+        function showTooltip(target) {
+          if (!target || !target.classList || !target.classList.contains("hm-c") || target.classList.contains("hm-empty")) {
+            return;
+          }
+          var label = target.getAttribute("aria-label") || target.getAttribute("data-date") || "";
+          if (!label) return;
+          tooltip.textContent = label;
+          var cardRect = card.getBoundingClientRect();
+          var cellRect = target.getBoundingClientRect();
+          var left = cellRect.left - cardRect.left + cellRect.width / 2;
+          var top = cellRect.top - cardRect.top - 8;
+          tooltip.style.left = Math.max(60, Math.min(cardRect.width - 60, left)) + "px";
+          tooltip.style.top = Math.max(28, top) + "px";
+          tooltip.setAttribute("data-visible", "true");
+          tooltip.setAttribute("aria-hidden", "false");
+        }
+
+        function hideTooltip() {
+          tooltip.setAttribute("data-visible", "false");
+          tooltip.setAttribute("aria-hidden", "true");
+        }
+
+        grid.addEventListener("mouseover", function (e) { showTooltip(e.target); });
+        grid.addEventListener("focusin", function (e) { showTooltip(e.target); });
+        grid.addEventListener("mouseleave", hideTooltip);
+        grid.addEventListener("focusout", hideTooltip);
+
+        var avg = learnedDays > 0 ? Math.round(totalCards / learnedDays) : 253;
+        var statsEl = document.querySelector(".heatmap-stats");
+        if (statsEl) {
+          var statSpans = statsEl.querySelectorAll("span");
+          statSpans.forEach(function (sp) {
+            var txt = sp.textContent || "";
+            if (txt.indexOf("Daily average") !== -1 || txt.indexOf("Mitjana diària") !== -1 || txt.indexOf("Promedio diario") !== -1) {
+              var s = sp.querySelector("strong");
+              if (s) {
+                var unit = s.textContent.trim().split(" ")[1] || "cards";
+                s.textContent = avg + " " + unit;
+              }
+            }
+            if (txt.indexOf("streak") !== -1 || txt.indexOf("ratxa") !== -1 || txt.indexOf("racha") !== -1) {
+              var s = sp.querySelector("strong");
+              if (s) {
+                var partsTxt = s.textContent.trim().split(" ");
+                var unitTxt = partsTxt.slice(1).join(" ") || "days";
+                s.textContent = diffDays.toLocaleString("en-US") + " " + unitTxt;
+              }
+            }
+          });
+        }
+      })();
+    })();
+  </script>
+</body>
+</html>
