@@ -188,16 +188,20 @@
     });
   }
 
-  // Auto-open folded section when navigating via anchor links or hash
+  // Auto-open folded section (and nested accordion if targeted) when navigating via anchor links or hash
   function openFoldForHash(hash) {
     if (!hash || hash.length < 2) return;
     var target = document.getElementById(hash.slice(1));
     if (!target) return;
     var section = target.tagName === "SECTION" ? target : target.closest("section");
-    if (!section) return;
-    var fold = section.querySelector(":scope > details.section-fold");
-    if (fold && !fold.open) {
-      fold.open = true;
+    if (section) {
+      var fold = section.querySelector(":scope > details.section-fold");
+      if (fold && !fold.open) {
+        fold.open = true;
+      }
+    }
+    if (target.tagName === "DETAILS" && !target.open) {
+      target.open = true;
     }
   }
 
