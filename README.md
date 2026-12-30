@@ -1,5 +1,7 @@
 # HipolitoB.github.io
 
+[![CI](https://github.com/HipolitoB/HipolitoB.github.io/actions/workflows/ci.yml/badge.svg)](https://github.com/HipolitoB/HipolitoB.github.io/actions/workflows/ci.yml)
+
 ## About
 
 Static multilingual portfolio (`EN` / `ES` / `CA`) for José Hipólito Baez, structured around international trade, port logistics, corporate procurement, and supply chain analytics. Live at [`https://hipolitob.github.io/`](https://hipolitob.github.io/).
