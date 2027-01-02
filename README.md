@@ -6,6 +6,11 @@
 
 Static multilingual portfolio (`EN` / `ES` / `CA`) for José Hipólito Baez, structured around international trade, port logistics, corporate procurement, and supply chain analytics. Live at [`https://hipolitob.github.io/`](https://hipolitob.github.io/).
 
+
+## Preview
+
+![Portfolio Preview](assets/portfolio-preview.png)
+
 ## Features
 
 - **Multilingual Editions:** Full English (`index.html`), Spanish (`es.html`), and Catalan (`ca.html`) views with localized metadata and language switcher.
